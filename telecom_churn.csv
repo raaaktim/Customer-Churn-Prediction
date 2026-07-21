@@ -1,0 +1,3001 @@
+CustomerID,Gender,Tenure_Months,Monthly_Charges,Contract_Type,Churn
+0001-SKU,Male,17,55.83,Month-to-month,1
+0002-SKU,Female,28,92.97,Month-to-month,1
+0003-SKU,Male,41,27.68,Month-to-month,0
+0004-SKU,Male,66,65.61,Month-to-month,0
+0005-SKU,Male,25,117.17,Month-to-month,1
+0006-SKU,Female,58,95.04,Month-to-month,0
+0007-SKU,Male,41,39.05,One year,0
+0008-SKU,Male,6,68.14,Month-to-month,1
+0009-SKU,Male,38,41.36,One year,0
+0010-SKU,Female,6,58.96,Two year,0
+0011-SKU,Male,45,96.01,Two year,0
+0012-SKU,Male,14,95.12,One year,1
+0013-SKU,Male,66,40.81,Two year,0
+0014-SKU,Male,40,110.22,Month-to-month,1
+0015-SKU,Female,3,77.26,Month-to-month,1
+0016-SKU,Male,24,55.99,Month-to-month,0
+0017-SKU,Female,19,68.19,One year,0
+0018-SKU,Female,18,78.51,Two year,0
+0019-SKU,Female,64,73.99,Month-to-month,0
+0020-SKU,Male,35,66.64,Two year,0
+0021-SKU,Female,62,68.49,Month-to-month,0
+0022-SKU,Male,1,35.64,Two year,1
+0023-SKU,Female,25,99.27,Month-to-month,1
+0024-SKU,Female,45,72.18,Month-to-month,1
+0025-SKU,Female,49,31.11,Month-to-month,0
+0026-SKU,Female,16,94.62,Month-to-month,1
+0027-SKU,Female,19,111.24,Month-to-month,1
+0028-SKU,Female,23,112.73,Month-to-month,1
+0029-SKU,Female,25,54.9,Two year,0
+0030-SKU,Female,16,31.55,Month-to-month,1
+0031-SKU,Male,54,69.84,Month-to-month,0
+0032-SKU,Male,1,29.26,One year,0
+0033-SKU,Female,42,111.4,One year,0
+0034-SKU,Female,19,36.36,Month-to-month,1
+0035-SKU,Female,34,43.28,Month-to-month,1
+0036-SKU,Male,55,58.66,Month-to-month,0
+0037-SKU,Female,18,56.32,Month-to-month,1
+0038-SKU,Male,34,97.47,One year,0
+0039-SKU,Male,45,63.63,Month-to-month,1
+0040-SKU,Male,6,35.08,Month-to-month,1
+0041-SKU,Male,21,44.72,One year,0
+0042-SKU,Male,70,68.91,Month-to-month,0
+0043-SKU,Female,48,32.75,One year,0
+0044-SKU,Female,39,79.17,Month-to-month,0
+0045-SKU,Female,31,74.57,Two year,0
+0046-SKU,Female,10,89.47,Month-to-month,1
+0047-SKU,Female,30,111.77,Two year,0
+0048-SKU,Male,18,109.23,One year,1
+0049-SKU,Female,60,112.61,Month-to-month,1
+0050-SKU,Female,15,42.47,One year,1
+0051-SKU,Male,4,31.16,Two year,1
+0052-SKU,Female,63,48.23,One year,0
+0053-SKU,Male,40,107.51,Two year,0
+0054-SKU,Female,9,115.21,Two year,1
+0055-SKU,Male,9,103.93,Month-to-month,1
+0056-SKU,Female,26,29.0,Month-to-month,1
+0057-SKU,Female,4,112.74,One year,1
+0058-SKU,Male,16,60.34,Month-to-month,1
+0059-SKU,Male,15,18.93,Two year,0
+0060-SKU,Male,52,62.24,Two year,0
+0061-SKU,Male,69,22.61,Month-to-month,0
+0062-SKU,Male,5,72.39,Month-to-month,1
+0063-SKU,Male,20,51.86,Two year,0
+0064-SKU,Male,18,65.34,Month-to-month,1
+0065-SKU,Male,2,79.32,Two year,1
+0066-SKU,Female,13,104.88,Month-to-month,1
+0067-SKU,Female,4,84.19,One year,0
+0068-SKU,Male,42,61.4,Month-to-month,0
+0069-SKU,Female,61,99.94,One year,0
+0070-SKU,Female,8,108.56,Month-to-month,1
+0071-SKU,Female,67,29.98,One year,0
+0072-SKU,Female,63,71.19,Month-to-month,0
+0073-SKU,Male,9,46.45,One year,0
+0074-SKU,Female,11,22.71,Two year,1
+0075-SKU,Male,42,84.85,Month-to-month,1
+0076-SKU,Female,13,104.28,Month-to-month,1
+0077-SKU,Female,36,34.29,Month-to-month,1
+0078-SKU,Female,13,99.24,One year,1
+0079-SKU,Male,12,103.34,One year,1
+0080-SKU,Female,37,109.43,Month-to-month,1
+0081-SKU,Male,52,44.53,Month-to-month,0
+0082-SKU,Female,71,108.4,Month-to-month,0
+0083-SKU,Male,2,50.07,One year,0
+0084-SKU,Female,56,73.23,Month-to-month,0
+0085-SKU,Male,60,23.05,Two year,0
+0086-SKU,Male,23,22.39,Month-to-month,0
+0087-SKU,Female,40,90.04,One year,1
+0088-SKU,Male,64,62.45,Month-to-month,0
+0089-SKU,Female,23,43.63,Month-to-month,0
+0090-SKU,Female,29,37.04,One year,0
+0091-SKU,Female,51,85.0,One year,0
+0092-SKU,Female,69,18.04,Two year,0
+0093-SKU,Female,31,98.59,Month-to-month,1
+0094-SKU,Female,50,25.92,Month-to-month,0
+0095-SKU,Female,20,37.15,One year,0
+0096-SKU,Female,55,56.62,One year,0
+0097-SKU,Female,2,66.49,Month-to-month,1
+0098-SKU,Female,25,53.5,Month-to-month,1
+0099-SKU,Female,13,50.07,Month-to-month,1
+0100-SKU,Male,70,114.39,Two year,0
+0101-SKU,Male,67,82.16,Month-to-month,1
+0102-SKU,Female,58,20.34,Month-to-month,0
+0103-SKU,Female,64,61.02,Month-to-month,1
+0104-SKU,Female,69,105.5,Month-to-month,0
+0105-SKU,Female,59,48.15,Month-to-month,0
+0106-SKU,Female,60,27.46,Month-to-month,0
+0107-SKU,Female,62,93.84,Month-to-month,0
+0108-SKU,Female,16,78.6,Two year,0
+0109-SKU,Female,68,75.03,Month-to-month,0
+0110-SKU,Male,15,23.36,Month-to-month,1
+0111-SKU,Female,55,32.05,Two year,0
+0112-SKU,Male,35,80.25,One year,1
+0113-SKU,Female,55,38.78,Month-to-month,0
+0114-SKU,Female,14,68.41,Month-to-month,1
+0115-SKU,Male,49,72.49,Month-to-month,0
+0116-SKU,Female,7,46.35,One year,0
+0117-SKU,Male,30,112.84,Two year,0
+0118-SKU,Female,49,102.25,One year,0
+0119-SKU,Female,16,90.24,One year,1
+0120-SKU,Male,51,25.8,One year,0
+0121-SKU,Female,72,28.61,Month-to-month,0
+0122-SKU,Male,42,67.28,Month-to-month,1
+0123-SKU,Female,17,34.07,One year,0
+0124-SKU,Male,63,115.83,Two year,0
+0125-SKU,Male,45,33.85,Month-to-month,1
+0126-SKU,Female,7,66.75,One year,1
+0127-SKU,Female,27,54.41,Month-to-month,1
+0128-SKU,Male,10,81.94,Month-to-month,1
+0129-SKU,Female,34,30.9,Month-to-month,1
+0130-SKU,Female,36,61.03,Month-to-month,0
+0131-SKU,Female,25,45.47,Two year,0
+0132-SKU,Male,6,106.78,Month-to-month,0
+0133-SKU,Male,24,22.06,One year,0
+0134-SKU,Male,18,109.37,Two year,1
+0135-SKU,Male,6,101.3,Two year,0
+0136-SKU,Male,29,47.76,Month-to-month,1
+0137-SKU,Male,25,96.93,Month-to-month,0
+0138-SKU,Male,55,21.12,Month-to-month,0
+0139-SKU,Male,46,114.69,Two year,1
+0140-SKU,Male,24,70.66,Two year,0
+0141-SKU,Female,26,48.33,Month-to-month,0
+0142-SKU,Male,28,54.26,Two year,0
+0143-SKU,Female,3,24.64,Month-to-month,1
+0144-SKU,Female,38,116.93,One year,0
+0145-SKU,Female,61,21.93,Month-to-month,0
+0146-SKU,Male,51,83.49,Two year,0
+0147-SKU,Male,48,62.27,Month-to-month,0
+0148-SKU,Male,21,112.89,Two year,0
+0149-SKU,Male,54,42.6,Two year,0
+0150-SKU,Female,56,71.21,One year,0
+0151-SKU,Male,59,66.24,Month-to-month,1
+0152-SKU,Male,72,88.29,Month-to-month,0
+0153-SKU,Male,51,24.8,Month-to-month,0
+0154-SKU,Male,20,37.38,Month-to-month,1
+0155-SKU,Male,59,39.46,Month-to-month,0
+0156-SKU,Female,71,91.82,Two year,0
+0157-SKU,Male,9,36.91,One year,0
+0158-SKU,Female,1,75.35,Month-to-month,1
+0159-SKU,Male,29,39.52,Month-to-month,1
+0160-SKU,Female,63,104.16,Month-to-month,0
+0161-SKU,Male,72,112.22,One year,0
+0162-SKU,Male,56,69.85,Month-to-month,0
+0163-SKU,Female,68,53.23,Two year,0
+0164-SKU,Female,35,41.41,Month-to-month,1
+0165-SKU,Female,3,22.98,Two year,0
+0166-SKU,Male,7,44.85,Two year,0
+0167-SKU,Female,27,83.42,Month-to-month,1
+0168-SKU,Male,1,71.36,Two year,1
+0169-SKU,Male,71,112.4,Month-to-month,0
+0170-SKU,Female,44,57.63,Two year,0
+0171-SKU,Female,41,87.39,Month-to-month,1
+0172-SKU,Male,42,66.93,Two year,0
+0173-SKU,Male,33,69.26,Two year,0
+0174-SKU,Female,50,44.78,Two year,0
+0175-SKU,Female,63,63.5,Two year,0
+0176-SKU,Female,37,65.08,Month-to-month,0
+0177-SKU,Male,59,88.66,Month-to-month,0
+0178-SKU,Male,48,112.06,Month-to-month,1
+0179-SKU,Male,5,50.93,Month-to-month,1
+0180-SKU,Male,48,22.22,One year,0
+0181-SKU,Male,3,67.63,Month-to-month,1
+0182-SKU,Male,47,72.45,Two year,0
+0183-SKU,Female,62,34.84,One year,0
+0184-SKU,Male,14,94.05,Two year,0
+0185-SKU,Male,63,116.49,Month-to-month,1
+0186-SKU,Male,61,112.58,Two year,0
+0187-SKU,Female,31,37.71,Two year,0
+0188-SKU,Male,17,105.54,Month-to-month,1
+0189-SKU,Male,24,88.45,One year,1
+0190-SKU,Female,23,63.38,Two year,0
+0191-SKU,Male,50,72.06,Month-to-month,1
+0192-SKU,Male,70,102.96,Month-to-month,1
+0193-SKU,Male,27,66.01,Month-to-month,1
+0194-SKU,Male,15,55.32,Month-to-month,1
+0195-SKU,Male,50,67.32,Month-to-month,1
+0196-SKU,Female,36,75.91,Month-to-month,1
+0197-SKU,Female,8,36.91,Month-to-month,1
+0198-SKU,Female,3,108.09,Month-to-month,1
+0199-SKU,Male,62,85.42,Two year,0
+0200-SKU,Male,47,81.33,Month-to-month,1
+0201-SKU,Male,61,27.95,Two year,0
+0202-SKU,Female,32,78.42,Month-to-month,1
+0203-SKU,Male,13,30.1,Month-to-month,0
+0204-SKU,Male,1,25.87,Month-to-month,1
+0205-SKU,Female,34,70.73,Month-to-month,1
+0206-SKU,Male,62,58.28,Month-to-month,0
+0207-SKU,Female,71,76.88,One year,0
+0208-SKU,Female,31,26.92,Month-to-month,1
+0209-SKU,Female,64,61.1,One year,0
+0210-SKU,Male,25,35.48,One year,0
+0211-SKU,Male,38,116.71,Month-to-month,1
+0212-SKU,Male,14,74.12,Month-to-month,1
+0213-SKU,Male,8,86.74,Two year,1
+0214-SKU,Male,54,50.54,Month-to-month,0
+0215-SKU,Male,2,27.47,Month-to-month,1
+0216-SKU,Male,56,115.59,Two year,1
+0217-SKU,Female,61,46.63,Month-to-month,0
+0218-SKU,Male,22,60.38,One year,1
+0219-SKU,Female,35,82.99,Two year,0
+0220-SKU,Male,16,20.47,Month-to-month,1
+0221-SKU,Male,50,99.03,Month-to-month,0
+0222-SKU,Male,43,71.66,Month-to-month,0
+0223-SKU,Female,17,45.82,Month-to-month,1
+0224-SKU,Female,58,24.16,Month-to-month,0
+0225-SKU,Female,2,34.25,One year,0
+0226-SKU,Female,4,107.5,Month-to-month,1
+0227-SKU,Male,39,86.6,Month-to-month,1
+0228-SKU,Female,6,42.99,Two year,0
+0229-SKU,Male,69,24.56,Two year,0
+0230-SKU,Male,69,87.06,One year,0
+0231-SKU,Female,20,75.24,Month-to-month,1
+0232-SKU,Female,64,58.45,One year,0
+0233-SKU,Female,16,54.36,Month-to-month,0
+0234-SKU,Female,51,39.68,Month-to-month,0
+0235-SKU,Female,37,84.96,Month-to-month,1
+0236-SKU,Female,69,115.07,Two year,0
+0237-SKU,Female,42,35.57,Month-to-month,0
+0238-SKU,Female,57,77.71,Month-to-month,0
+0239-SKU,Male,66,60.42,Month-to-month,0
+0240-SKU,Female,9,62.67,Month-to-month,1
+0241-SKU,Female,64,43.41,Two year,0
+0242-SKU,Male,22,100.51,One year,1
+0243-SKU,Female,34,66.53,Two year,0
+0244-SKU,Male,55,72.34,Month-to-month,1
+0245-SKU,Male,29,48.48,Month-to-month,0
+0246-SKU,Female,38,36.18,Month-to-month,0
+0247-SKU,Male,18,26.59,Month-to-month,1
+0248-SKU,Male,71,89.41,Month-to-month,0
+0249-SKU,Male,65,37.62,Two year,0
+0250-SKU,Male,1,87.01,Month-to-month,1
+0251-SKU,Female,4,57.04,Month-to-month,1
+0252-SKU,Male,4,59.58,Month-to-month,1
+0253-SKU,Female,27,64.92,Month-to-month,0
+0254-SKU,Male,43,54.77,Month-to-month,1
+0255-SKU,Male,59,28.06,Two year,0
+0256-SKU,Male,32,48.96,Two year,0
+0257-SKU,Male,33,84.37,Two year,0
+0258-SKU,Female,28,84.58,Month-to-month,0
+0259-SKU,Female,55,46.62,Month-to-month,0
+0260-SKU,Male,60,64.01,Month-to-month,0
+0261-SKU,Male,70,37.34,Month-to-month,0
+0262-SKU,Female,62,39.04,Two year,0
+0263-SKU,Male,34,20.3,Month-to-month,1
+0264-SKU,Male,56,107.67,Month-to-month,0
+0265-SKU,Male,13,39.07,Month-to-month,1
+0266-SKU,Female,56,40.75,Month-to-month,0
+0267-SKU,Female,18,45.96,One year,0
+0268-SKU,Female,54,30.74,Month-to-month,0
+0269-SKU,Male,43,81.93,Month-to-month,0
+0270-SKU,Male,39,25.51,Month-to-month,0
+0271-SKU,Female,61,31.42,Month-to-month,0
+0272-SKU,Female,42,82.48,Two year,1
+0273-SKU,Female,18,51.97,Two year,0
+0274-SKU,Female,23,88.79,Two year,0
+0275-SKU,Male,54,73.74,Two year,0
+0276-SKU,Female,30,43.6,Month-to-month,1
+0277-SKU,Male,58,83.08,One year,0
+0278-SKU,Female,68,29.63,Month-to-month,1
+0279-SKU,Male,67,71.64,Month-to-month,0
+0280-SKU,Female,71,61.71,Two year,0
+0281-SKU,Female,18,44.79,Month-to-month,0
+0282-SKU,Female,7,78.4,Two year,1
+0283-SKU,Female,40,105.13,Month-to-month,0
+0284-SKU,Male,70,117.89,One year,0
+0285-SKU,Female,65,78.78,One year,0
+0286-SKU,Male,68,58.47,Two year,0
+0287-SKU,Male,49,40.52,One year,0
+0288-SKU,Male,52,43.71,One year,0
+0289-SKU,Male,29,65.95,Month-to-month,1
+0290-SKU,Female,21,54.73,Month-to-month,1
+0291-SKU,Male,9,109.38,Month-to-month,1
+0292-SKU,Male,47,54.83,One year,0
+0293-SKU,Male,42,55.34,Month-to-month,0
+0294-SKU,Female,51,56.35,One year,0
+0295-SKU,Female,56,101.66,Month-to-month,0
+0296-SKU,Female,51,83.08,Month-to-month,0
+0297-SKU,Female,70,79.42,One year,0
+0298-SKU,Male,20,51.41,Month-to-month,1
+0299-SKU,Male,27,99.79,Month-to-month,1
+0300-SKU,Female,38,21.84,Month-to-month,1
+0301-SKU,Male,72,105.08,Two year,0
+0302-SKU,Male,65,69.27,One year,0
+0303-SKU,Male,54,57.83,Month-to-month,0
+0304-SKU,Female,24,67.72,Month-to-month,1
+0305-SKU,Female,47,84.74,Month-to-month,0
+0306-SKU,Male,71,19.28,Two year,0
+0307-SKU,Female,63,105.16,One year,0
+0308-SKU,Female,57,62.67,Month-to-month,0
+0309-SKU,Female,55,52.3,Month-to-month,0
+0310-SKU,Female,60,31.82,Month-to-month,0
+0311-SKU,Female,62,61.95,One year,0
+0312-SKU,Male,30,67.63,Two year,0
+0313-SKU,Female,22,58.36,Month-to-month,1
+0314-SKU,Male,29,85.87,Month-to-month,0
+0315-SKU,Male,41,60.09,Month-to-month,0
+0316-SKU,Female,42,114.14,Two year,1
+0317-SKU,Male,65,77.93,Month-to-month,0
+0318-SKU,Male,31,98.75,Two year,0
+0319-SKU,Male,30,28.94,One year,0
+0320-SKU,Female,18,57.73,Month-to-month,1
+0321-SKU,Female,17,51.68,Month-to-month,1
+0322-SKU,Male,38,74.95,Month-to-month,1
+0323-SKU,Female,14,104.11,One year,1
+0324-SKU,Female,56,25.83,Two year,0
+0325-SKU,Female,22,25.26,One year,0
+0326-SKU,Female,67,103.03,Month-to-month,0
+0327-SKU,Male,56,39.29,Month-to-month,0
+0328-SKU,Male,19,84.88,Two year,0
+0329-SKU,Female,57,72.29,Two year,0
+0330-SKU,Female,44,101.29,Month-to-month,1
+0331-SKU,Male,35,30.51,Two year,0
+0332-SKU,Male,1,30.98,One year,0
+0333-SKU,Female,52,73.68,One year,0
+0334-SKU,Male,70,112.64,One year,0
+0335-SKU,Female,37,59.5,Two year,0
+0336-SKU,Female,65,50.69,One year,0
+0337-SKU,Male,51,78.67,Month-to-month,1
+0338-SKU,Male,1,111.04,Month-to-month,1
+0339-SKU,Female,21,101.69,Two year,0
+0340-SKU,Female,53,117.55,Month-to-month,1
+0341-SKU,Male,16,20.26,Month-to-month,1
+0342-SKU,Female,61,29.29,Month-to-month,0
+0343-SKU,Male,54,78.95,Month-to-month,0
+0344-SKU,Female,40,100.06,One year,0
+0345-SKU,Male,26,46.52,Two year,0
+0346-SKU,Male,65,41.92,Month-to-month,0
+0347-SKU,Male,64,96.7,Month-to-month,0
+0348-SKU,Female,43,23.64,Month-to-month,0
+0349-SKU,Female,17,54.94,Two year,0
+0350-SKU,Male,59,68.58,One year,0
+0351-SKU,Female,23,74.03,Month-to-month,0
+0352-SKU,Male,7,90.86,Two year,0
+0353-SKU,Male,44,53.48,Two year,0
+0354-SKU,Female,53,79.27,Two year,0
+0355-SKU,Female,71,76.54,Two year,0
+0356-SKU,Male,34,72.76,Month-to-month,1
+0357-SKU,Female,46,82.05,Two year,0
+0358-SKU,Female,68,43.94,Month-to-month,0
+0359-SKU,Male,16,26.46,Two year,0
+0360-SKU,Male,71,29.93,One year,0
+0361-SKU,Female,19,40.46,Two year,1
+0362-SKU,Male,2,68.02,One year,1
+0363-SKU,Male,10,102.04,Month-to-month,1
+0364-SKU,Female,50,88.13,Month-to-month,0
+0365-SKU,Male,12,96.9,Two year,0
+0366-SKU,Male,70,53.1,Two year,0
+0367-SKU,Female,22,58.47,Month-to-month,1
+0368-SKU,Female,32,57.37,Month-to-month,1
+0369-SKU,Male,1,37.19,Month-to-month,1
+0370-SKU,Male,54,24.12,One year,0
+0371-SKU,Female,58,77.09,Two year,0
+0372-SKU,Female,70,116.92,Month-to-month,1
+0373-SKU,Female,18,34.68,Month-to-month,0
+0374-SKU,Female,6,22.67,Two year,0
+0375-SKU,Male,45,95.95,One year,1
+0376-SKU,Female,23,43.26,Month-to-month,0
+0377-SKU,Female,23,100.96,One year,1
+0378-SKU,Male,26,88.39,Month-to-month,1
+0379-SKU,Female,7,112.57,Month-to-month,1
+0380-SKU,Male,44,58.89,One year,0
+0381-SKU,Female,27,84.2,One year,0
+0382-SKU,Female,26,64.49,Two year,0
+0383-SKU,Female,36,81.06,One year,0
+0384-SKU,Male,55,62.96,Two year,0
+0385-SKU,Male,64,36.86,Month-to-month,0
+0386-SKU,Female,57,68.79,Month-to-month,1
+0387-SKU,Male,69,70.86,Month-to-month,0
+0388-SKU,Male,61,99.06,Month-to-month,1
+0389-SKU,Male,2,91.55,One year,1
+0390-SKU,Male,55,84.38,Two year,0
+0391-SKU,Male,38,29.34,Month-to-month,0
+0392-SKU,Male,29,90.06,Month-to-month,1
+0393-SKU,Female,26,68.03,Two year,0
+0394-SKU,Female,35,107.41,Month-to-month,1
+0395-SKU,Male,67,109.99,One year,0
+0396-SKU,Female,29,23.52,One year,0
+0397-SKU,Female,34,100.06,One year,1
+0398-SKU,Female,41,21.77,Month-to-month,0
+0399-SKU,Female,41,54.72,Month-to-month,0
+0400-SKU,Male,23,72.23,Two year,0
+0401-SKU,Female,71,32.81,One year,0
+0402-SKU,Female,3,92.63,Month-to-month,1
+0403-SKU,Male,58,18.84,Two year,0
+0404-SKU,Male,32,34.86,Month-to-month,1
+0405-SKU,Female,31,76.08,One year,1
+0406-SKU,Female,43,89.44,Month-to-month,0
+0407-SKU,Female,7,109.66,Two year,1
+0408-SKU,Female,1,88.55,Month-to-month,1
+0409-SKU,Female,61,85.18,Month-to-month,0
+0410-SKU,Female,14,57.43,Month-to-month,0
+0411-SKU,Male,52,18.13,Month-to-month,0
+0412-SKU,Female,6,30.02,Two year,0
+0413-SKU,Female,10,71.46,Two year,0
+0414-SKU,Male,71,85.51,Month-to-month,0
+0415-SKU,Male,30,59.74,Month-to-month,1
+0416-SKU,Male,21,91.07,One year,0
+0417-SKU,Male,60,70.19,Two year,0
+0418-SKU,Female,63,25.42,One year,0
+0419-SKU,Female,42,37.2,Month-to-month,0
+0420-SKU,Female,51,102.0,Month-to-month,0
+0421-SKU,Female,64,90.49,One year,0
+0422-SKU,Female,56,107.48,Month-to-month,0
+0423-SKU,Female,41,29.76,One year,0
+0424-SKU,Male,32,117.02,Month-to-month,1
+0425-SKU,Female,15,38.94,Two year,0
+0426-SKU,Male,62,19.18,Month-to-month,0
+0427-SKU,Male,27,117.74,One year,1
+0428-SKU,Female,28,46.11,Month-to-month,1
+0429-SKU,Male,64,84.8,One year,0
+0430-SKU,Female,59,35.67,Month-to-month,0
+0431-SKU,Male,58,76.02,One year,0
+0432-SKU,Female,2,108.4,One year,1
+0433-SKU,Male,36,50.02,One year,0
+0434-SKU,Female,71,85.03,One year,0
+0435-SKU,Female,13,36.79,One year,0
+0436-SKU,Female,15,80.48,Two year,1
+0437-SKU,Female,60,51.65,Month-to-month,0
+0438-SKU,Female,22,39.12,Two year,0
+0439-SKU,Male,63,49.32,Month-to-month,0
+0440-SKU,Male,25,35.88,Month-to-month,0
+0441-SKU,Male,48,108.19,Month-to-month,1
+0442-SKU,Female,43,57.72,Month-to-month,0
+0443-SKU,Male,38,42.53,Two year,0
+0444-SKU,Female,41,62.84,One year,0
+0445-SKU,Female,45,50.05,Two year,0
+0446-SKU,Male,40,92.44,Month-to-month,0
+0447-SKU,Male,17,115.12,Month-to-month,1
+0448-SKU,Female,57,61.8,Month-to-month,0
+0449-SKU,Male,2,104.1,Month-to-month,1
+0450-SKU,Female,62,74.59,Month-to-month,0
+0451-SKU,Female,9,33.72,Month-to-month,1
+0452-SKU,Female,68,87.06,Month-to-month,1
+0453-SKU,Female,17,69.34,One year,1
+0454-SKU,Female,50,83.06,One year,0
+0455-SKU,Male,40,106.97,Two year,0
+0456-SKU,Male,58,62.04,Two year,0
+0457-SKU,Female,21,108.12,One year,1
+0458-SKU,Female,18,93.07,Month-to-month,1
+0459-SKU,Male,55,66.86,One year,0
+0460-SKU,Male,29,78.32,Two year,0
+0461-SKU,Female,24,50.56,Month-to-month,1
+0462-SKU,Male,17,116.36,Month-to-month,1
+0463-SKU,Female,18,84.74,Two year,0
+0464-SKU,Male,42,22.38,Month-to-month,1
+0465-SKU,Female,45,50.66,One year,0
+0466-SKU,Male,17,80.33,One year,0
+0467-SKU,Female,14,23.63,Month-to-month,0
+0468-SKU,Male,49,20.39,Month-to-month,0
+0469-SKU,Male,29,63.0,Month-to-month,1
+0470-SKU,Female,4,51.27,Month-to-month,1
+0471-SKU,Male,20,61.83,Month-to-month,1
+0472-SKU,Female,47,44.27,Two year,0
+0473-SKU,Male,9,34.47,Month-to-month,1
+0474-SKU,Female,27,86.91,Month-to-month,1
+0475-SKU,Male,15,69.46,Month-to-month,0
+0476-SKU,Female,19,38.02,Two year,0
+0477-SKU,Male,52,49.96,Month-to-month,1
+0478-SKU,Female,26,77.18,Month-to-month,1
+0479-SKU,Male,26,25.22,Two year,0
+0480-SKU,Female,26,32.75,Two year,0
+0481-SKU,Female,46,25.32,Month-to-month,0
+0482-SKU,Female,49,99.23,Two year,0
+0483-SKU,Male,53,93.24,Month-to-month,0
+0484-SKU,Female,3,93.33,Month-to-month,1
+0485-SKU,Male,66,89.63,Month-to-month,0
+0486-SKU,Female,42,84.94,Month-to-month,1
+0487-SKU,Male,19,65.7,One year,0
+0488-SKU,Female,17,82.23,Month-to-month,1
+0489-SKU,Male,33,21.84,Month-to-month,0
+0490-SKU,Male,49,80.15,One year,0
+0491-SKU,Female,56,95.79,Two year,0
+0492-SKU,Male,63,68.04,Month-to-month,0
+0493-SKU,Male,3,53.75,One year,1
+0494-SKU,Female,49,45.74,Month-to-month,0
+0495-SKU,Male,55,82.28,Two year,0
+0496-SKU,Male,26,87.28,One year,0
+0497-SKU,Male,72,105.1,Two year,0
+0498-SKU,Female,52,52.23,Month-to-month,0
+0499-SKU,Male,7,94.98,Month-to-month,1
+0500-SKU,Female,46,74.14,Month-to-month,0
+0501-SKU,Male,46,106.28,Month-to-month,1
+0502-SKU,Male,16,70.78,Month-to-month,1
+0503-SKU,Male,24,69.76,Two year,0
+0504-SKU,Female,61,75.79,Month-to-month,0
+0505-SKU,Male,54,92.93,Month-to-month,1
+0506-SKU,Male,62,114.47,Two year,0
+0507-SKU,Female,1,25.36,Month-to-month,1
+0508-SKU,Male,49,23.34,Two year,0
+0509-SKU,Female,25,111.76,Month-to-month,1
+0510-SKU,Female,10,70.99,Month-to-month,0
+0511-SKU,Male,16,79.49,Month-to-month,1
+0512-SKU,Female,58,66.24,Month-to-month,0
+0513-SKU,Male,72,27.37,Two year,0
+0514-SKU,Female,29,94.81,Month-to-month,1
+0515-SKU,Female,6,92.72,Month-to-month,1
+0516-SKU,Male,16,49.17,Month-to-month,1
+0517-SKU,Female,20,48.62,Month-to-month,0
+0518-SKU,Female,71,101.78,Two year,0
+0519-SKU,Female,43,25.24,Month-to-month,0
+0520-SKU,Female,26,106.11,One year,1
+0521-SKU,Female,71,43.67,Two year,0
+0522-SKU,Male,33,77.3,One year,0
+0523-SKU,Female,26,111.6,Two year,1
+0524-SKU,Male,45,85.81,Month-to-month,0
+0525-SKU,Female,63,59.44,Month-to-month,1
+0526-SKU,Male,67,86.95,Month-to-month,0
+0527-SKU,Male,52,52.4,One year,0
+0528-SKU,Female,68,45.73,Two year,0
+0529-SKU,Female,26,117.67,Month-to-month,1
+0530-SKU,Female,2,93.08,One year,1
+0531-SKU,Male,14,82.47,Month-to-month,1
+0532-SKU,Female,30,53.53,One year,1
+0533-SKU,Male,49,22.92,Month-to-month,0
+0534-SKU,Male,12,21.11,Two year,0
+0535-SKU,Male,44,73.42,One year,0
+0536-SKU,Female,33,94.2,Month-to-month,1
+0537-SKU,Female,13,71.74,Month-to-month,1
+0538-SKU,Male,26,102.08,Month-to-month,1
+0539-SKU,Male,21,21.34,Month-to-month,1
+0540-SKU,Female,28,54.68,Month-to-month,1
+0541-SKU,Male,48,41.71,Two year,0
+0542-SKU,Female,40,62.73,One year,0
+0543-SKU,Male,66,25.24,Month-to-month,0
+0544-SKU,Female,23,113.41,Month-to-month,1
+0545-SKU,Male,48,40.33,Two year,0
+0546-SKU,Female,2,110.23,One year,1
+0547-SKU,Male,20,60.59,Month-to-month,1
+0548-SKU,Female,59,116.55,One year,0
+0549-SKU,Female,46,73.41,Month-to-month,1
+0550-SKU,Male,3,111.08,Month-to-month,1
+0551-SKU,Male,55,18.53,Month-to-month,0
+0552-SKU,Female,12,92.82,Month-to-month,1
+0553-SKU,Male,40,108.31,Month-to-month,1
+0554-SKU,Female,66,31.97,Two year,0
+0555-SKU,Male,16,27.61,Two year,0
+0556-SKU,Female,34,60.46,One year,0
+0557-SKU,Female,44,111.37,Month-to-month,1
+0558-SKU,Female,6,72.24,Month-to-month,1
+0559-SKU,Female,64,70.75,One year,0
+0560-SKU,Female,22,32.11,Month-to-month,0
+0561-SKU,Female,18,18.08,Month-to-month,0
+0562-SKU,Male,12,99.01,Month-to-month,1
+0563-SKU,Male,52,26.76,Two year,0
+0564-SKU,Male,51,81.38,Month-to-month,0
+0565-SKU,Female,71,109.46,Month-to-month,0
+0566-SKU,Female,48,38.87,Two year,0
+0567-SKU,Female,19,84.53,Month-to-month,1
+0568-SKU,Female,6,25.87,Month-to-month,1
+0569-SKU,Male,27,78.38,Month-to-month,1
+0570-SKU,Male,53,34.39,Month-to-month,0
+0571-SKU,Female,48,91.6,Two year,0
+0572-SKU,Male,7,48.12,Month-to-month,1
+0573-SKU,Male,59,64.34,Month-to-month,0
+0574-SKU,Female,69,77.94,Two year,0
+0575-SKU,Male,11,35.13,Two year,0
+0576-SKU,Female,15,92.16,Two year,1
+0577-SKU,Male,64,48.26,Month-to-month,0
+0578-SKU,Female,3,84.24,Month-to-month,1
+0579-SKU,Female,69,33.83,Two year,0
+0580-SKU,Female,23,86.81,Two year,0
+0581-SKU,Female,53,30.82,Month-to-month,0
+0582-SKU,Male,37,60.54,Month-to-month,1
+0583-SKU,Female,9,42.72,Month-to-month,1
+0584-SKU,Female,15,92.84,Two year,0
+0585-SKU,Female,3,44.2,Month-to-month,1
+0586-SKU,Male,70,106.17,Month-to-month,0
+0587-SKU,Female,17,107.18,Month-to-month,1
+0588-SKU,Male,26,37.64,One year,0
+0589-SKU,Female,21,79.38,Two year,0
+0590-SKU,Male,72,26.77,Month-to-month,0
+0591-SKU,Male,21,57.15,Two year,0
+0592-SKU,Female,11,89.33,Two year,0
+0593-SKU,Male,38,83.94,Month-to-month,0
+0594-SKU,Female,72,80.47,Month-to-month,0
+0595-SKU,Female,35,46.25,Month-to-month,0
+0596-SKU,Female,14,55.8,Two year,0
+0597-SKU,Male,14,28.29,One year,0
+0598-SKU,Male,10,89.9,One year,1
+0599-SKU,Female,12,68.39,Two year,0
+0600-SKU,Female,38,88.88,Month-to-month,0
+0601-SKU,Male,34,42.89,Two year,0
+0602-SKU,Female,41,50.44,Month-to-month,0
+0603-SKU,Female,10,51.42,Month-to-month,1
+0604-SKU,Female,17,20.57,One year,0
+0605-SKU,Male,17,52.1,Two year,0
+0606-SKU,Male,67,98.33,Month-to-month,0
+0607-SKU,Male,62,107.73,Two year,0
+0608-SKU,Female,1,69.82,Two year,0
+0609-SKU,Female,12,63.55,Month-to-month,0
+0610-SKU,Female,4,21.08,Two year,0
+0611-SKU,Male,42,105.92,Month-to-month,0
+0612-SKU,Female,13,19.3,Month-to-month,0
+0613-SKU,Female,4,112.48,Month-to-month,1
+0614-SKU,Female,69,66.92,Two year,0
+0615-SKU,Female,19,52.19,One year,0
+0616-SKU,Male,2,110.42,Month-to-month,1
+0617-SKU,Male,12,20.44,Month-to-month,0
+0618-SKU,Female,6,76.14,One year,1
+0619-SKU,Male,8,72.89,Month-to-month,1
+0620-SKU,Male,51,39.93,Two year,0
+0621-SKU,Female,11,60.89,Two year,1
+0622-SKU,Female,63,83.23,Month-to-month,0
+0623-SKU,Male,57,90.71,Two year,0
+0624-SKU,Female,12,18.07,Month-to-month,1
+0625-SKU,Male,2,111.69,Two year,1
+0626-SKU,Female,8,34.45,One year,0
+0627-SKU,Male,11,41.36,One year,1
+0628-SKU,Female,53,44.35,Month-to-month,0
+0629-SKU,Male,10,21.78,Two year,0
+0630-SKU,Male,8,30.31,Month-to-month,0
+0631-SKU,Male,36,116.63,Month-to-month,1
+0632-SKU,Female,14,49.52,Month-to-month,0
+0633-SKU,Male,54,29.53,One year,0
+0634-SKU,Male,21,28.7,Month-to-month,1
+0635-SKU,Female,50,89.95,One year,0
+0636-SKU,Female,39,103.46,Two year,0
+0637-SKU,Male,20,43.7,Month-to-month,0
+0638-SKU,Male,7,20.09,One year,0
+0639-SKU,Female,9,40.31,Month-to-month,1
+0640-SKU,Female,1,23.65,Two year,0
+0641-SKU,Female,26,28.34,Two year,0
+0642-SKU,Female,38,61.15,Month-to-month,1
+0643-SKU,Female,38,40.99,One year,0
+0644-SKU,Male,61,69.59,Month-to-month,0
+0645-SKU,Female,44,43.35,Month-to-month,1
+0646-SKU,Male,44,112.05,Two year,0
+0647-SKU,Male,62,108.59,Month-to-month,0
+0648-SKU,Male,6,74.68,Month-to-month,1
+0649-SKU,Female,17,53.44,Month-to-month,1
+0650-SKU,Male,51,56.11,Two year,0
+0651-SKU,Male,38,59.19,Month-to-month,1
+0652-SKU,Female,24,90.76,Month-to-month,1
+0653-SKU,Male,51,63.16,One year,0
+0654-SKU,Male,10,103.67,Two year,1
+0655-SKU,Female,72,112.41,Month-to-month,0
+0656-SKU,Male,21,51.59,Month-to-month,0
+0657-SKU,Male,70,74.07,Month-to-month,0
+0658-SKU,Male,57,27.51,Month-to-month,0
+0659-SKU,Female,39,38.05,Month-to-month,0
+0660-SKU,Female,33,59.35,One year,0
+0661-SKU,Female,59,38.62,One year,0
+0662-SKU,Male,18,105.66,One year,1
+0663-SKU,Male,56,33.83,Month-to-month,0
+0664-SKU,Female,57,63.57,Two year,0
+0665-SKU,Male,48,78.57,Month-to-month,0
+0666-SKU,Male,42,87.19,Two year,0
+0667-SKU,Female,27,56.31,One year,0
+0668-SKU,Female,52,104.91,Month-to-month,1
+0669-SKU,Male,42,74.83,One year,0
+0670-SKU,Male,32,61.95,Month-to-month,1
+0671-SKU,Male,26,24.72,One year,0
+0672-SKU,Female,25,64.47,Month-to-month,1
+0673-SKU,Female,23,100.07,Month-to-month,1
+0674-SKU,Female,57,79.45,Two year,0
+0675-SKU,Female,52,101.22,Month-to-month,0
+0676-SKU,Male,31,67.4,Two year,0
+0677-SKU,Female,64,29.85,Month-to-month,0
+0678-SKU,Female,71,19.36,One year,0
+0679-SKU,Female,33,48.32,One year,0
+0680-SKU,Female,2,87.8,Month-to-month,1
+0681-SKU,Female,18,97.03,Month-to-month,1
+0682-SKU,Male,47,47.58,Month-to-month,1
+0683-SKU,Male,33,67.57,Month-to-month,1
+0684-SKU,Female,35,60.11,Month-to-month,0
+0685-SKU,Male,51,59.05,One year,0
+0686-SKU,Female,18,41.13,Two year,0
+0687-SKU,Female,72,31.64,Two year,0
+0688-SKU,Male,30,37.67,Two year,0
+0689-SKU,Male,44,23.53,Two year,0
+0690-SKU,Female,53,37.81,One year,0
+0691-SKU,Female,10,18.92,Month-to-month,1
+0692-SKU,Female,52,80.73,Two year,0
+0693-SKU,Male,49,49.64,One year,0
+0694-SKU,Female,11,115.31,One year,0
+0695-SKU,Female,66,37.37,Month-to-month,0
+0696-SKU,Female,58,52.58,Month-to-month,0
+0697-SKU,Male,36,53.78,Month-to-month,0
+0698-SKU,Female,33,18.85,Two year,0
+0699-SKU,Female,47,101.92,Month-to-month,1
+0700-SKU,Male,13,21.2,Month-to-month,1
+0701-SKU,Female,40,112.02,Two year,0
+0702-SKU,Female,68,107.21,Month-to-month,0
+0703-SKU,Male,42,71.55,Month-to-month,1
+0704-SKU,Female,19,72.36,Month-to-month,1
+0705-SKU,Male,19,83.38,One year,1
+0706-SKU,Male,58,56.71,Two year,0
+0707-SKU,Female,23,82.72,Month-to-month,1
+0708-SKU,Female,54,22.48,Two year,0
+0709-SKU,Female,65,23.4,Month-to-month,0
+0710-SKU,Female,12,63.72,Two year,0
+0711-SKU,Male,24,72.96,Two year,0
+0712-SKU,Female,34,106.78,Two year,0
+0713-SKU,Male,53,28.47,Month-to-month,0
+0714-SKU,Female,8,100.26,Two year,0
+0715-SKU,Female,18,39.0,One year,0
+0716-SKU,Female,57,57.41,Month-to-month,0
+0717-SKU,Male,5,49.66,Two year,1
+0718-SKU,Female,26,58.02,Month-to-month,1
+0719-SKU,Female,30,33.05,Two year,0
+0720-SKU,Female,54,68.36,Month-to-month,0
+0721-SKU,Female,13,98.16,One year,0
+0722-SKU,Male,29,62.15,Month-to-month,1
+0723-SKU,Female,3,67.06,Month-to-month,1
+0724-SKU,Male,58,102.88,Month-to-month,0
+0725-SKU,Male,2,88.61,Month-to-month,1
+0726-SKU,Male,28,67.05,Month-to-month,1
+0727-SKU,Male,2,43.77,Month-to-month,1
+0728-SKU,Male,7,106.49,One year,1
+0729-SKU,Male,26,75.7,Month-to-month,1
+0730-SKU,Female,16,40.11,Month-to-month,1
+0731-SKU,Male,23,44.91,One year,0
+0732-SKU,Male,40,98.31,Month-to-month,1
+0733-SKU,Male,60,22.41,Two year,0
+0734-SKU,Female,32,117.21,Two year,0
+0735-SKU,Female,15,31.04,One year,0
+0736-SKU,Male,13,97.61,One year,1
+0737-SKU,Female,5,57.48,Two year,1
+0738-SKU,Male,52,67.22,Month-to-month,0
+0739-SKU,Male,41,106.07,Month-to-month,1
+0740-SKU,Female,53,59.29,Month-to-month,0
+0741-SKU,Male,50,71.75,Two year,0
+0742-SKU,Female,15,22.93,Month-to-month,0
+0743-SKU,Female,7,18.23,One year,1
+0744-SKU,Male,40,42.48,Two year,0
+0745-SKU,Male,28,86.06,Two year,0
+0746-SKU,Female,32,30.13,Month-to-month,0
+0747-SKU,Male,15,29.38,Month-to-month,1
+0748-SKU,Male,70,59.1,Two year,0
+0749-SKU,Male,65,82.78,One year,0
+0750-SKU,Female,4,89.21,Month-to-month,1
+0751-SKU,Female,11,35.85,Month-to-month,1
+0752-SKU,Male,26,25.96,Two year,0
+0753-SKU,Female,61,112.04,One year,0
+0754-SKU,Female,37,44.07,Two year,0
+0755-SKU,Female,23,103.33,Two year,1
+0756-SKU,Female,40,104.35,One year,0
+0757-SKU,Female,23,95.25,Month-to-month,1
+0758-SKU,Male,16,34.88,Month-to-month,0
+0759-SKU,Male,61,100.18,Month-to-month,1
+0760-SKU,Male,68,94.93,Month-to-month,0
+0761-SKU,Female,31,77.67,Two year,0
+0762-SKU,Female,53,51.72,One year,0
+0763-SKU,Male,25,44.25,Two year,0
+0764-SKU,Female,44,30.19,Month-to-month,0
+0765-SKU,Male,12,68.98,One year,0
+0766-SKU,Male,9,76.53,One year,1
+0767-SKU,Male,12,53.93,One year,0
+0768-SKU,Female,69,65.54,One year,0
+0769-SKU,Female,54,54.35,Month-to-month,0
+0770-SKU,Male,54,82.1,Month-to-month,0
+0771-SKU,Male,28,108.13,Month-to-month,1
+0772-SKU,Male,56,34.39,Month-to-month,0
+0773-SKU,Male,69,56.14,Month-to-month,0
+0774-SKU,Female,58,32.09,One year,0
+0775-SKU,Female,42,80.49,Two year,0
+0776-SKU,Male,38,90.89,One year,1
+0777-SKU,Male,68,111.19,One year,0
+0778-SKU,Female,53,45.89,Month-to-month,1
+0779-SKU,Female,33,113.02,One year,1
+0780-SKU,Male,71,24.33,Month-to-month,0
+0781-SKU,Male,56,78.3,Month-to-month,0
+0782-SKU,Male,72,23.71,Month-to-month,0
+0783-SKU,Female,51,107.38,Month-to-month,0
+0784-SKU,Female,43,70.98,Month-to-month,1
+0785-SKU,Female,15,84.93,Month-to-month,1
+0786-SKU,Male,38,101.16,Month-to-month,1
+0787-SKU,Male,15,33.03,Two year,0
+0788-SKU,Female,5,21.86,Month-to-month,0
+0789-SKU,Female,54,105.89,Month-to-month,1
+0790-SKU,Male,51,49.49,Month-to-month,0
+0791-SKU,Female,10,30.9,One year,0
+0792-SKU,Female,12,64.85,Month-to-month,1
+0793-SKU,Male,4,77.83,Month-to-month,1
+0794-SKU,Female,18,21.1,Month-to-month,1
+0795-SKU,Male,36,45.49,Month-to-month,0
+0796-SKU,Male,25,21.28,Month-to-month,0
+0797-SKU,Male,36,60.03,Month-to-month,0
+0798-SKU,Male,67,107.51,Month-to-month,0
+0799-SKU,Male,9,116.27,Month-to-month,1
+0800-SKU,Male,61,81.7,Month-to-month,1
+0801-SKU,Male,53,34.16,Two year,0
+0802-SKU,Female,18,108.58,One year,1
+0803-SKU,Male,43,69.62,Month-to-month,1
+0804-SKU,Male,35,33.37,Month-to-month,0
+0805-SKU,Female,63,110.17,Two year,0
+0806-SKU,Female,4,93.75,Month-to-month,1
+0807-SKU,Female,41,91.17,Month-to-month,1
+0808-SKU,Male,45,88.92,One year,0
+0809-SKU,Female,50,38.03,Month-to-month,0
+0810-SKU,Male,28,39.1,Month-to-month,1
+0811-SKU,Male,42,86.83,Month-to-month,0
+0812-SKU,Male,69,39.97,Two year,0
+0813-SKU,Male,1,61.87,Month-to-month,1
+0814-SKU,Female,39,96.2,One year,0
+0815-SKU,Female,17,96.4,Two year,0
+0816-SKU,Male,35,63.33,Month-to-month,1
+0817-SKU,Male,46,97.22,Month-to-month,0
+0818-SKU,Male,42,101.86,Month-to-month,1
+0819-SKU,Female,39,83.48,Month-to-month,0
+0820-SKU,Male,49,40.84,Month-to-month,0
+0821-SKU,Male,62,45.4,Two year,0
+0822-SKU,Female,38,49.48,One year,0
+0823-SKU,Female,23,29.68,One year,0
+0824-SKU,Male,22,45.32,Month-to-month,1
+0825-SKU,Female,4,38.95,Two year,1
+0826-SKU,Female,49,63.53,Two year,0
+0827-SKU,Male,59,108.84,Two year,0
+0828-SKU,Female,68,28.45,Month-to-month,0
+0829-SKU,Male,71,90.03,One year,0
+0830-SKU,Female,2,86.73,Month-to-month,1
+0831-SKU,Male,49,27.58,Month-to-month,0
+0832-SKU,Male,31,110.26,Month-to-month,1
+0833-SKU,Male,40,74.85,One year,0
+0834-SKU,Female,48,54.37,One year,0
+0835-SKU,Male,51,93.65,Month-to-month,1
+0836-SKU,Female,43,43.74,Month-to-month,1
+0837-SKU,Male,55,87.35,Month-to-month,1
+0838-SKU,Male,49,21.97,Month-to-month,0
+0839-SKU,Female,57,101.94,Month-to-month,0
+0840-SKU,Male,15,62.82,Month-to-month,1
+0841-SKU,Male,27,81.67,Two year,1
+0842-SKU,Female,68,40.12,Month-to-month,0
+0843-SKU,Male,64,85.71,Month-to-month,1
+0844-SKU,Male,30,95.22,Month-to-month,0
+0845-SKU,Male,36,65.32,Two year,0
+0846-SKU,Male,67,79.77,One year,0
+0847-SKU,Female,49,63.63,One year,0
+0848-SKU,Female,55,107.41,Month-to-month,1
+0849-SKU,Male,56,67.79,One year,0
+0850-SKU,Female,68,102.18,Month-to-month,0
+0851-SKU,Male,44,98.14,One year,1
+0852-SKU,Female,31,59.05,Two year,0
+0853-SKU,Male,58,41.01,One year,0
+0854-SKU,Male,53,58.61,Two year,0
+0855-SKU,Male,23,100.62,One year,1
+0856-SKU,Male,28,40.76,Month-to-month,1
+0857-SKU,Male,16,70.44,Two year,1
+0858-SKU,Male,37,98.61,Month-to-month,1
+0859-SKU,Female,21,53.35,Month-to-month,1
+0860-SKU,Male,17,82.22,Month-to-month,1
+0861-SKU,Female,37,42.56,Month-to-month,0
+0862-SKU,Male,19,28.93,Month-to-month,0
+0863-SKU,Female,30,97.44,Month-to-month,1
+0864-SKU,Female,45,27.9,Month-to-month,1
+0865-SKU,Female,18,45.14,One year,0
+0866-SKU,Male,62,103.51,Month-to-month,0
+0867-SKU,Male,36,52.65,Month-to-month,1
+0868-SKU,Female,52,115.3,One year,0
+0869-SKU,Male,19,115.97,Month-to-month,1
+0870-SKU,Female,44,44.83,One year,0
+0871-SKU,Male,7,22.1,One year,1
+0872-SKU,Female,44,88.51,Two year,0
+0873-SKU,Female,68,63.1,One year,0
+0874-SKU,Male,34,28.08,Month-to-month,1
+0875-SKU,Female,66,88.75,One year,0
+0876-SKU,Male,69,21.12,Month-to-month,0
+0877-SKU,Female,55,105.02,Month-to-month,0
+0878-SKU,Female,10,31.87,Two year,0
+0879-SKU,Male,42,30.73,Month-to-month,0
+0880-SKU,Male,41,35.57,Two year,0
+0881-SKU,Male,69,114.03,Two year,0
+0882-SKU,Female,10,87.32,Two year,1
+0883-SKU,Male,10,98.14,Two year,1
+0884-SKU,Female,60,57.76,Month-to-month,0
+0885-SKU,Female,51,51.63,Month-to-month,0
+0886-SKU,Male,21,41.45,One year,1
+0887-SKU,Male,8,66.06,Month-to-month,1
+0888-SKU,Female,65,73.18,One year,0
+0889-SKU,Female,30,81.18,One year,1
+0890-SKU,Male,49,43.71,One year,0
+0891-SKU,Male,9,112.87,Month-to-month,1
+0892-SKU,Male,17,34.98,Month-to-month,0
+0893-SKU,Male,69,114.57,Month-to-month,0
+0894-SKU,Male,58,19.49,Month-to-month,0
+0895-SKU,Female,57,66.11,Two year,0
+0896-SKU,Female,62,51.34,Month-to-month,0
+0897-SKU,Female,52,62.91,Month-to-month,0
+0898-SKU,Female,61,75.07,Month-to-month,0
+0899-SKU,Male,40,61.56,One year,0
+0900-SKU,Male,38,59.48,One year,1
+0901-SKU,Male,43,91.27,Month-to-month,1
+0902-SKU,Female,63,86.59,Month-to-month,0
+0903-SKU,Female,19,101.33,Month-to-month,1
+0904-SKU,Male,50,43.0,Month-to-month,0
+0905-SKU,Male,33,78.95,One year,0
+0906-SKU,Female,13,76.52,One year,1
+0907-SKU,Female,62,54.97,Month-to-month,0
+0908-SKU,Male,43,66.61,Month-to-month,1
+0909-SKU,Male,49,49.38,Two year,1
+0910-SKU,Female,36,32.18,Month-to-month,0
+0911-SKU,Male,10,39.38,One year,0
+0912-SKU,Male,6,28.55,Month-to-month,1
+0913-SKU,Male,57,86.31,Month-to-month,1
+0914-SKU,Female,1,84.07,Month-to-month,1
+0915-SKU,Female,71,113.06,Month-to-month,1
+0916-SKU,Female,58,90.97,Two year,0
+0917-SKU,Female,21,23.2,Month-to-month,1
+0918-SKU,Female,56,106.42,Month-to-month,1
+0919-SKU,Female,20,104.27,Month-to-month,0
+0920-SKU,Female,54,62.33,Month-to-month,0
+0921-SKU,Male,25,76.59,Month-to-month,1
+0922-SKU,Male,28,115.61,Month-to-month,1
+0923-SKU,Male,5,71.23,Two year,0
+0924-SKU,Male,21,108.53,Month-to-month,1
+0925-SKU,Male,18,26.3,Month-to-month,0
+0926-SKU,Male,47,37.11,Two year,0
+0927-SKU,Male,70,62.08,Month-to-month,0
+0928-SKU,Female,57,76.48,Two year,0
+0929-SKU,Female,19,99.62,Month-to-month,1
+0930-SKU,Male,65,116.83,Two year,0
+0931-SKU,Male,3,56.89,One year,0
+0932-SKU,Female,42,22.74,Two year,0
+0933-SKU,Male,21,98.12,Two year,1
+0934-SKU,Male,40,78.44,Month-to-month,1
+0935-SKU,Female,67,37.85,Two year,0
+0936-SKU,Male,25,67.48,Month-to-month,1
+0937-SKU,Female,55,92.23,Month-to-month,0
+0938-SKU,Male,52,95.04,Month-to-month,1
+0939-SKU,Female,44,67.96,Month-to-month,1
+0940-SKU,Female,56,48.52,Month-to-month,0
+0941-SKU,Female,55,115.37,One year,0
+0942-SKU,Male,70,84.34,Month-to-month,0
+0943-SKU,Female,66,58.82,Two year,0
+0944-SKU,Male,19,46.05,Two year,0
+0945-SKU,Male,7,91.11,Month-to-month,1
+0946-SKU,Male,63,42.22,Month-to-month,0
+0947-SKU,Male,42,35.17,Month-to-month,0
+0948-SKU,Female,42,70.98,Month-to-month,0
+0949-SKU,Female,59,47.0,Month-to-month,0
+0950-SKU,Male,20,80.89,Month-to-month,1
+0951-SKU,Male,17,29.79,Month-to-month,1
+0952-SKU,Female,27,83.49,Two year,0
+0953-SKU,Male,47,46.33,One year,0
+0954-SKU,Female,2,18.02,Month-to-month,1
+0955-SKU,Male,63,30.69,One year,0
+0956-SKU,Male,62,111.36,Month-to-month,0
+0957-SKU,Female,19,104.74,Month-to-month,1
+0958-SKU,Male,17,41.36,One year,1
+0959-SKU,Female,69,95.84,Month-to-month,0
+0960-SKU,Male,39,78.86,Month-to-month,1
+0961-SKU,Male,71,115.09,Two year,0
+0962-SKU,Male,39,55.36,Two year,0
+0963-SKU,Female,36,86.15,One year,0
+0964-SKU,Male,40,24.35,One year,0
+0965-SKU,Male,45,57.62,One year,0
+0966-SKU,Male,4,114.38,Month-to-month,1
+0967-SKU,Male,25,71.9,Month-to-month,1
+0968-SKU,Female,69,46.79,Month-to-month,1
+0969-SKU,Female,30,30.03,Month-to-month,1
+0970-SKU,Male,68,88.35,Month-to-month,1
+0971-SKU,Female,29,82.49,Month-to-month,1
+0972-SKU,Male,68,55.39,Two year,0
+0973-SKU,Male,51,113.09,Two year,0
+0974-SKU,Male,24,20.22,One year,0
+0975-SKU,Female,14,48.37,Month-to-month,1
+0976-SKU,Female,69,110.11,Two year,0
+0977-SKU,Female,18,50.09,Month-to-month,0
+0978-SKU,Female,42,43.23,Two year,0
+0979-SKU,Female,57,71.42,Month-to-month,0
+0980-SKU,Female,12,100.38,Two year,1
+0981-SKU,Female,17,28.31,Month-to-month,1
+0982-SKU,Female,30,112.3,Two year,0
+0983-SKU,Female,23,97.51,Two year,1
+0984-SKU,Male,1,36.13,Month-to-month,1
+0985-SKU,Female,32,89.2,Month-to-month,0
+0986-SKU,Female,9,56.5,Two year,0
+0987-SKU,Female,15,58.23,Month-to-month,1
+0988-SKU,Female,28,96.33,Two year,0
+0989-SKU,Female,24,114.28,One year,1
+0990-SKU,Female,60,30.67,Month-to-month,0
+0991-SKU,Female,35,60.06,Month-to-month,0
+0992-SKU,Female,27,66.09,Month-to-month,0
+0993-SKU,Female,20,55.63,Two year,0
+0994-SKU,Female,65,54.32,Month-to-month,0
+0995-SKU,Female,49,23.23,Month-to-month,0
+0996-SKU,Male,1,86.55,Month-to-month,1
+0997-SKU,Male,10,61.62,One year,1
+0998-SKU,Female,47,37.48,Two year,0
+0999-SKU,Female,59,99.6,Two year,0
+1000-SKU,Male,62,98.26,Month-to-month,1
+1001-SKU,Female,18,66.64,Two year,1
+1002-SKU,Male,46,47.85,Two year,0
+1003-SKU,Male,32,81.81,One year,1
+1004-SKU,Male,27,46.82,Two year,0
+1005-SKU,Male,18,41.6,Month-to-month,1
+1006-SKU,Male,39,91.05,Month-to-month,0
+1007-SKU,Female,49,22.03,Two year,0
+1008-SKU,Male,44,27.48,Month-to-month,0
+1009-SKU,Female,72,18.68,Two year,0
+1010-SKU,Female,54,33.29,Two year,0
+1011-SKU,Male,34,24.9,Month-to-month,1
+1012-SKU,Male,71,117.58,Two year,0
+1013-SKU,Female,36,46.88,Month-to-month,1
+1014-SKU,Male,18,32.93,Month-to-month,0
+1015-SKU,Male,38,42.1,One year,0
+1016-SKU,Female,59,111.61,Two year,0
+1017-SKU,Female,9,70.02,Month-to-month,1
+1018-SKU,Male,72,54.48,Month-to-month,0
+1019-SKU,Female,51,105.34,One year,0
+1020-SKU,Male,35,57.5,One year,0
+1021-SKU,Male,5,51.5,One year,1
+1022-SKU,Male,14,38.73,Month-to-month,1
+1023-SKU,Female,30,55.78,Month-to-month,1
+1024-SKU,Female,4,49.67,Month-to-month,1
+1025-SKU,Female,39,85.73,Two year,0
+1026-SKU,Female,64,46.96,Month-to-month,0
+1027-SKU,Female,25,75.72,Month-to-month,1
+1028-SKU,Male,28,24.59,Two year,0
+1029-SKU,Male,66,37.13,Month-to-month,0
+1030-SKU,Male,22,58.74,Two year,0
+1031-SKU,Male,31,111.69,One year,0
+1032-SKU,Female,23,55.73,Two year,0
+1033-SKU,Male,48,84.41,Month-to-month,1
+1034-SKU,Female,20,43.51,Month-to-month,0
+1035-SKU,Male,38,30.7,One year,0
+1036-SKU,Female,55,23.85,Two year,0
+1037-SKU,Female,68,48.54,One year,0
+1038-SKU,Male,1,33.77,Month-to-month,1
+1039-SKU,Male,7,35.4,Two year,0
+1040-SKU,Male,57,94.08,Two year,0
+1041-SKU,Male,12,19.58,One year,0
+1042-SKU,Female,5,73.78,Two year,0
+1043-SKU,Male,50,55.95,Two year,0
+1044-SKU,Male,42,68.65,One year,0
+1045-SKU,Female,12,74.28,Month-to-month,1
+1046-SKU,Male,18,49.34,Month-to-month,1
+1047-SKU,Male,66,47.51,Month-to-month,0
+1048-SKU,Male,17,91.34,Month-to-month,1
+1049-SKU,Male,68,105.13,Month-to-month,0
+1050-SKU,Male,71,37.26,Month-to-month,0
+1051-SKU,Female,62,27.76,Month-to-month,0
+1052-SKU,Male,41,107.78,Month-to-month,0
+1053-SKU,Male,34,52.99,Two year,0
+1054-SKU,Male,70,73.13,Two year,0
+1055-SKU,Male,45,53.95,Month-to-month,0
+1056-SKU,Male,58,30.58,Two year,0
+1057-SKU,Female,51,76.93,Month-to-month,0
+1058-SKU,Male,34,70.51,Month-to-month,1
+1059-SKU,Female,44,38.3,Month-to-month,0
+1060-SKU,Female,15,63.19,Month-to-month,1
+1061-SKU,Male,70,97.69,Two year,0
+1062-SKU,Male,50,77.04,One year,0
+1063-SKU,Male,32,27.69,Month-to-month,0
+1064-SKU,Male,67,72.8,Month-to-month,0
+1065-SKU,Female,3,88.27,Month-to-month,1
+1066-SKU,Male,51,97.27,Month-to-month,1
+1067-SKU,Male,67,80.91,Month-to-month,0
+1068-SKU,Male,48,33.27,Month-to-month,0
+1069-SKU,Male,17,89.02,Two year,0
+1070-SKU,Male,7,85.73,Two year,1
+1071-SKU,Male,13,20.44,Month-to-month,1
+1072-SKU,Female,66,59.17,Two year,0
+1073-SKU,Female,4,51.3,Month-to-month,1
+1074-SKU,Male,10,84.94,Month-to-month,1
+1075-SKU,Male,17,39.61,Month-to-month,1
+1076-SKU,Male,52,77.09,One year,0
+1077-SKU,Female,6,109.32,Two year,1
+1078-SKU,Male,69,97.78,One year,0
+1079-SKU,Female,9,110.15,Month-to-month,1
+1080-SKU,Male,21,115.85,One year,1
+1081-SKU,Male,24,19.07,Month-to-month,1
+1082-SKU,Male,4,80.27,Two year,1
+1083-SKU,Male,24,59.28,Month-to-month,1
+1084-SKU,Female,59,103.99,Month-to-month,1
+1085-SKU,Female,3,43.18,One year,1
+1086-SKU,Male,68,116.1,One year,0
+1087-SKU,Male,40,79.37,Month-to-month,0
+1088-SKU,Female,48,97.35,One year,0
+1089-SKU,Female,54,26.56,Month-to-month,0
+1090-SKU,Female,35,36.35,One year,0
+1091-SKU,Female,56,93.84,Two year,0
+1092-SKU,Male,40,20.2,Two year,0
+1093-SKU,Female,68,99.69,One year,0
+1094-SKU,Male,46,19.39,Month-to-month,0
+1095-SKU,Female,13,83.71,Month-to-month,1
+1096-SKU,Female,27,54.51,Two year,0
+1097-SKU,Female,6,79.15,Month-to-month,1
+1098-SKU,Female,17,87.6,Month-to-month,1
+1099-SKU,Female,36,52.25,Month-to-month,0
+1100-SKU,Male,2,28.8,Month-to-month,1
+1101-SKU,Male,52,24.96,One year,0
+1102-SKU,Female,66,76.89,Month-to-month,0
+1103-SKU,Female,52,70.07,One year,0
+1104-SKU,Male,43,92.22,Month-to-month,1
+1105-SKU,Female,22,68.97,Month-to-month,1
+1106-SKU,Female,55,60.24,Month-to-month,0
+1107-SKU,Male,67,57.81,Month-to-month,0
+1108-SKU,Female,60,20.64,Month-to-month,0
+1109-SKU,Female,58,51.56,One year,0
+1110-SKU,Male,12,115.6,Month-to-month,1
+1111-SKU,Male,69,105.36,Two year,0
+1112-SKU,Male,39,50.94,Month-to-month,0
+1113-SKU,Female,13,76.78,Month-to-month,1
+1114-SKU,Male,41,102.73,One year,0
+1115-SKU,Male,57,62.13,Month-to-month,1
+1116-SKU,Male,53,19.8,Month-to-month,0
+1117-SKU,Male,12,25.45,Month-to-month,1
+1118-SKU,Male,13,69.04,Month-to-month,1
+1119-SKU,Male,57,114.94,Two year,0
+1120-SKU,Female,40,87.32,Month-to-month,1
+1121-SKU,Female,45,25.09,Two year,0
+1122-SKU,Male,35,36.94,Two year,0
+1123-SKU,Male,3,95.13,Month-to-month,1
+1124-SKU,Male,5,102.14,Two year,1
+1125-SKU,Female,11,79.77,Month-to-month,1
+1126-SKU,Female,71,82.44,Two year,0
+1127-SKU,Female,56,20.83,Month-to-month,0
+1128-SKU,Female,10,100.85,One year,1
+1129-SKU,Female,34,96.83,Month-to-month,1
+1130-SKU,Female,67,43.9,Month-to-month,0
+1131-SKU,Female,72,88.87,One year,0
+1132-SKU,Female,31,39.49,One year,0
+1133-SKU,Female,71,22.03,Month-to-month,0
+1134-SKU,Male,66,38.11,Month-to-month,0
+1135-SKU,Male,70,35.86,One year,0
+1136-SKU,Male,41,51.77,One year,0
+1137-SKU,Male,63,59.84,Two year,0
+1138-SKU,Female,32,68.85,Two year,0
+1139-SKU,Female,20,65.68,Two year,0
+1140-SKU,Male,57,45.07,One year,0
+1141-SKU,Female,50,20.92,Month-to-month,0
+1142-SKU,Male,25,78.51,Month-to-month,0
+1143-SKU,Female,12,57.57,Two year,1
+1144-SKU,Male,71,47.87,One year,0
+1145-SKU,Female,39,104.69,Month-to-month,1
+1146-SKU,Female,17,92.67,Month-to-month,1
+1147-SKU,Male,45,103.78,Two year,0
+1148-SKU,Female,11,67.5,Month-to-month,0
+1149-SKU,Male,70,31.09,Month-to-month,0
+1150-SKU,Male,23,87.62,Month-to-month,1
+1151-SKU,Male,70,38.61,Month-to-month,0
+1152-SKU,Male,38,62.12,Month-to-month,0
+1153-SKU,Female,2,24.5,Month-to-month,0
+1154-SKU,Female,72,100.53,Month-to-month,0
+1155-SKU,Female,37,30.59,Two year,0
+1156-SKU,Male,49,108.31,Month-to-month,1
+1157-SKU,Female,52,104.42,Two year,0
+1158-SKU,Male,33,64.46,Two year,0
+1159-SKU,Female,22,92.44,Month-to-month,1
+1160-SKU,Female,5,79.94,One year,1
+1161-SKU,Female,18,98.31,Month-to-month,1
+1162-SKU,Male,38,61.18,Two year,0
+1163-SKU,Female,37,96.58,Month-to-month,1
+1164-SKU,Female,64,64.25,One year,0
+1165-SKU,Male,10,112.1,One year,1
+1166-SKU,Female,42,66.64,Month-to-month,0
+1167-SKU,Male,48,64.26,Month-to-month,1
+1168-SKU,Female,44,96.51,One year,0
+1169-SKU,Male,16,100.16,One year,1
+1170-SKU,Male,54,73.45,Month-to-month,0
+1171-SKU,Female,35,35.98,One year,0
+1172-SKU,Male,28,64.78,Month-to-month,0
+1173-SKU,Male,2,114.81,One year,1
+1174-SKU,Male,13,93.3,Month-to-month,1
+1175-SKU,Male,41,99.12,Two year,1
+1176-SKU,Male,59,21.28,Month-to-month,0
+1177-SKU,Male,69,64.79,Month-to-month,0
+1178-SKU,Female,53,82.66,Month-to-month,1
+1179-SKU,Male,45,101.0,Month-to-month,1
+1180-SKU,Male,20,22.93,Month-to-month,1
+1181-SKU,Female,24,103.24,Month-to-month,1
+1182-SKU,Female,61,72.84,Two year,0
+1183-SKU,Female,58,37.73,Month-to-month,0
+1184-SKU,Female,27,49.73,Month-to-month,1
+1185-SKU,Female,26,46.19,Month-to-month,1
+1186-SKU,Female,7,71.09,Month-to-month,1
+1187-SKU,Female,42,23.17,Month-to-month,0
+1188-SKU,Male,47,33.85,Month-to-month,0
+1189-SKU,Male,53,99.27,Month-to-month,1
+1190-SKU,Female,59,31.26,Month-to-month,0
+1191-SKU,Male,38,41.34,Month-to-month,1
+1192-SKU,Male,69,63.34,One year,0
+1193-SKU,Male,53,69.71,Month-to-month,0
+1194-SKU,Female,15,94.36,Month-to-month,1
+1195-SKU,Female,26,62.73,Two year,0
+1196-SKU,Male,48,96.99,Month-to-month,0
+1197-SKU,Female,19,79.83,One year,1
+1198-SKU,Male,9,29.31,Month-to-month,0
+1199-SKU,Male,64,33.63,Two year,0
+1200-SKU,Male,54,61.7,Two year,0
+1201-SKU,Male,51,57.69,Month-to-month,1
+1202-SKU,Female,39,92.35,Two year,0
+1203-SKU,Female,4,76.07,Month-to-month,1
+1204-SKU,Female,3,56.81,Month-to-month,1
+1205-SKU,Male,64,35.08,Two year,0
+1206-SKU,Female,29,40.68,Two year,0
+1207-SKU,Male,11,75.55,Month-to-month,1
+1208-SKU,Female,58,60.34,Month-to-month,0
+1209-SKU,Male,27,69.49,Month-to-month,1
+1210-SKU,Male,21,35.07,Month-to-month,0
+1211-SKU,Male,39,84.29,Two year,0
+1212-SKU,Female,46,103.25,Month-to-month,0
+1213-SKU,Female,66,43.79,Month-to-month,0
+1214-SKU,Female,36,67.15,Month-to-month,1
+1215-SKU,Female,65,115.55,Month-to-month,0
+1216-SKU,Male,63,51.32,Month-to-month,0
+1217-SKU,Female,35,77.5,One year,1
+1218-SKU,Female,31,27.02,Two year,0
+1219-SKU,Male,28,78.6,Two year,0
+1220-SKU,Male,1,26.96,Month-to-month,1
+1221-SKU,Male,25,113.92,Two year,0
+1222-SKU,Female,43,89.57,Two year,0
+1223-SKU,Male,67,96.82,Two year,0
+1224-SKU,Male,63,88.41,Month-to-month,0
+1225-SKU,Male,51,76.97,Month-to-month,1
+1226-SKU,Female,2,62.99,Month-to-month,1
+1227-SKU,Male,64,103.84,Month-to-month,0
+1228-SKU,Female,69,113.68,Month-to-month,0
+1229-SKU,Female,9,67.9,Month-to-month,1
+1230-SKU,Male,2,111.15,Month-to-month,1
+1231-SKU,Male,34,76.33,One year,1
+1232-SKU,Female,60,71.84,Month-to-month,0
+1233-SKU,Male,61,63.45,Month-to-month,0
+1234-SKU,Male,31,38.93,Two year,0
+1235-SKU,Female,10,18.37,Two year,0
+1236-SKU,Female,36,42.15,Two year,0
+1237-SKU,Male,49,68.97,Two year,0
+1238-SKU,Female,70,56.0,Month-to-month,0
+1239-SKU,Male,49,62.85,Two year,0
+1240-SKU,Male,3,116.06,Month-to-month,1
+1241-SKU,Male,5,53.03,Month-to-month,1
+1242-SKU,Female,61,63.22,Month-to-month,0
+1243-SKU,Male,26,31.35,Month-to-month,0
+1244-SKU,Male,72,22.8,Month-to-month,0
+1245-SKU,Male,5,95.54,One year,0
+1246-SKU,Female,15,75.07,Two year,0
+1247-SKU,Female,16,94.07,One year,0
+1248-SKU,Female,1,32.99,Month-to-month,1
+1249-SKU,Female,16,75.18,Two year,0
+1250-SKU,Female,37,43.36,One year,0
+1251-SKU,Male,3,40.81,Month-to-month,0
+1252-SKU,Female,52,19.15,One year,0
+1253-SKU,Female,47,31.03,Month-to-month,0
+1254-SKU,Female,13,48.93,Month-to-month,1
+1255-SKU,Male,55,29.69,Two year,0
+1256-SKU,Female,21,116.59,Month-to-month,1
+1257-SKU,Female,66,48.86,Month-to-month,0
+1258-SKU,Male,54,31.03,Two year,0
+1259-SKU,Female,27,37.91,One year,0
+1260-SKU,Male,38,76.77,Month-to-month,0
+1261-SKU,Male,58,24.4,Month-to-month,1
+1262-SKU,Male,62,104.24,Month-to-month,0
+1263-SKU,Male,46,114.15,One year,1
+1264-SKU,Male,11,42.67,Month-to-month,1
+1265-SKU,Female,72,63.01,Month-to-month,0
+1266-SKU,Male,8,20.21,Two year,1
+1267-SKU,Male,71,82.07,Month-to-month,0
+1268-SKU,Female,64,59.39,Month-to-month,0
+1269-SKU,Male,21,45.01,Month-to-month,1
+1270-SKU,Female,72,38.68,One year,0
+1271-SKU,Female,63,83.4,Month-to-month,0
+1272-SKU,Female,64,59.62,Month-to-month,0
+1273-SKU,Male,20,35.97,Two year,0
+1274-SKU,Male,8,86.91,Month-to-month,1
+1275-SKU,Male,58,74.51,Month-to-month,1
+1276-SKU,Female,46,103.87,Month-to-month,1
+1277-SKU,Male,31,29.75,Month-to-month,0
+1278-SKU,Male,9,96.57,Month-to-month,1
+1279-SKU,Male,15,85.35,Month-to-month,1
+1280-SKU,Female,26,29.5,Month-to-month,1
+1281-SKU,Female,10,87.48,Month-to-month,1
+1282-SKU,Male,29,62.15,Two year,0
+1283-SKU,Male,36,112.5,Two year,1
+1284-SKU,Male,37,32.16,Two year,0
+1285-SKU,Male,71,82.28,Two year,0
+1286-SKU,Female,23,56.2,Month-to-month,1
+1287-SKU,Female,41,113.68,Two year,1
+1288-SKU,Female,28,51.0,Month-to-month,0
+1289-SKU,Female,48,114.22,Two year,0
+1290-SKU,Male,38,108.15,Two year,0
+1291-SKU,Male,31,45.04,One year,0
+1292-SKU,Male,14,98.35,Two year,0
+1293-SKU,Female,29,117.56,One year,0
+1294-SKU,Male,51,43.27,Month-to-month,0
+1295-SKU,Female,49,61.68,Month-to-month,0
+1296-SKU,Female,43,70.02,One year,0
+1297-SKU,Male,72,47.49,Month-to-month,0
+1298-SKU,Male,5,19.53,One year,1
+1299-SKU,Male,42,40.01,Two year,0
+1300-SKU,Female,7,46.19,Month-to-month,1
+1301-SKU,Male,42,62.36,Two year,1
+1302-SKU,Female,36,35.11,Two year,0
+1303-SKU,Male,27,105.33,Two year,0
+1304-SKU,Female,58,88.49,Two year,0
+1305-SKU,Female,46,26.52,Month-to-month,0
+1306-SKU,Male,66,83.01,Two year,0
+1307-SKU,Female,25,83.37,Two year,0
+1308-SKU,Female,27,113.62,Month-to-month,1
+1309-SKU,Male,1,18.3,Month-to-month,1
+1310-SKU,Female,42,42.79,One year,0
+1311-SKU,Male,52,110.78,Month-to-month,1
+1312-SKU,Female,25,111.21,One year,1
+1313-SKU,Male,54,90.06,One year,0
+1314-SKU,Male,67,94.58,Month-to-month,0
+1315-SKU,Female,6,27.15,One year,0
+1316-SKU,Female,58,69.39,Two year,0
+1317-SKU,Female,70,41.16,Month-to-month,0
+1318-SKU,Female,53,36.12,Month-to-month,0
+1319-SKU,Female,66,99.03,Month-to-month,1
+1320-SKU,Male,58,31.5,Month-to-month,0
+1321-SKU,Female,2,64.87,Two year,0
+1322-SKU,Male,22,111.86,Month-to-month,1
+1323-SKU,Male,37,36.58,One year,0
+1324-SKU,Female,20,115.8,Month-to-month,1
+1325-SKU,Male,24,117.43,Month-to-month,1
+1326-SKU,Male,65,73.56,Two year,0
+1327-SKU,Male,65,35.01,One year,0
+1328-SKU,Male,1,49.61,Month-to-month,0
+1329-SKU,Female,3,60.45,Month-to-month,1
+1330-SKU,Male,46,48.93,Month-to-month,1
+1331-SKU,Female,55,46.06,Month-to-month,0
+1332-SKU,Female,64,115.22,One year,0
+1333-SKU,Male,45,33.34,Month-to-month,0
+1334-SKU,Female,26,91.33,Month-to-month,1
+1335-SKU,Female,65,18.04,Month-to-month,0
+1336-SKU,Female,24,77.62,Two year,0
+1337-SKU,Male,35,109.59,Two year,0
+1338-SKU,Female,24,46.79,Month-to-month,1
+1339-SKU,Female,28,36.55,Two year,0
+1340-SKU,Female,16,83.17,Month-to-month,1
+1341-SKU,Male,59,89.26,Month-to-month,1
+1342-SKU,Female,54,86.8,Two year,0
+1343-SKU,Male,16,49.93,Two year,0
+1344-SKU,Male,15,43.22,Two year,0
+1345-SKU,Male,11,113.59,One year,1
+1346-SKU,Male,65,110.33,Month-to-month,0
+1347-SKU,Male,68,63.73,Two year,0
+1348-SKU,Male,43,102.62,Month-to-month,0
+1349-SKU,Female,69,63.23,One year,0
+1350-SKU,Male,13,60.44,Month-to-month,1
+1351-SKU,Female,10,33.68,One year,0
+1352-SKU,Female,41,60.64,Month-to-month,0
+1353-SKU,Male,50,71.74,Month-to-month,0
+1354-SKU,Female,71,20.25,Two year,0
+1355-SKU,Female,59,62.41,Month-to-month,0
+1356-SKU,Female,39,96.14,Month-to-month,0
+1357-SKU,Female,3,86.0,Month-to-month,1
+1358-SKU,Male,7,81.52,Month-to-month,1
+1359-SKU,Female,49,108.96,Month-to-month,0
+1360-SKU,Male,26,19.8,Month-to-month,0
+1361-SKU,Female,33,73.7,Two year,0
+1362-SKU,Female,48,96.73,Month-to-month,1
+1363-SKU,Male,2,72.13,Two year,0
+1364-SKU,Female,71,50.39,One year,0
+1365-SKU,Female,32,31.63,Month-to-month,1
+1366-SKU,Female,4,106.76,One year,1
+1367-SKU,Male,20,65.08,Month-to-month,1
+1368-SKU,Female,36,105.81,Two year,0
+1369-SKU,Male,32,76.59,Month-to-month,0
+1370-SKU,Female,28,85.42,Month-to-month,1
+1371-SKU,Male,1,98.43,Two year,0
+1372-SKU,Male,60,83.92,Two year,0
+1373-SKU,Female,56,57.81,Two year,0
+1374-SKU,Female,35,69.36,Month-to-month,1
+1375-SKU,Male,30,98.3,Two year,0
+1376-SKU,Male,54,55.37,Month-to-month,1
+1377-SKU,Female,36,56.81,Month-to-month,1
+1378-SKU,Male,55,27.57,Month-to-month,1
+1379-SKU,Female,58,109.46,One year,0
+1380-SKU,Female,65,27.1,Month-to-month,0
+1381-SKU,Female,69,82.82,Month-to-month,0
+1382-SKU,Female,51,59.32,Two year,0
+1383-SKU,Male,22,58.56,Month-to-month,1
+1384-SKU,Female,53,85.96,Month-to-month,0
+1385-SKU,Male,36,24.71,Month-to-month,1
+1386-SKU,Female,68,77.37,Two year,0
+1387-SKU,Male,36,95.2,Month-to-month,1
+1388-SKU,Female,52,100.82,Month-to-month,0
+1389-SKU,Male,53,35.05,Two year,0
+1390-SKU,Male,50,107.74,Two year,0
+1391-SKU,Female,41,83.61,Month-to-month,0
+1392-SKU,Female,18,106.19,One year,1
+1393-SKU,Female,22,66.53,Two year,0
+1394-SKU,Female,66,72.2,One year,0
+1395-SKU,Male,21,109.9,Month-to-month,1
+1396-SKU,Female,44,107.99,Two year,0
+1397-SKU,Male,47,62.82,Month-to-month,0
+1398-SKU,Male,39,45.44,Month-to-month,1
+1399-SKU,Female,29,57.32,Month-to-month,1
+1400-SKU,Male,54,56.78,Month-to-month,0
+1401-SKU,Male,17,46.69,Month-to-month,1
+1402-SKU,Male,60,44.86,Two year,0
+1403-SKU,Male,31,104.11,Month-to-month,1
+1404-SKU,Female,49,24.99,Month-to-month,0
+1405-SKU,Female,2,85.76,Month-to-month,1
+1406-SKU,Female,48,35.28,Month-to-month,1
+1407-SKU,Female,14,52.45,Two year,0
+1408-SKU,Male,59,24.15,Month-to-month,0
+1409-SKU,Male,58,45.0,Month-to-month,0
+1410-SKU,Female,58,94.84,Month-to-month,0
+1411-SKU,Female,51,106.5,Month-to-month,0
+1412-SKU,Female,2,40.15,Month-to-month,1
+1413-SKU,Male,41,64.35,One year,0
+1414-SKU,Female,16,65.03,Two year,0
+1415-SKU,Female,4,105.36,Month-to-month,1
+1416-SKU,Female,12,94.28,One year,1
+1417-SKU,Male,29,69.31,One year,1
+1418-SKU,Male,7,85.07,Two year,1
+1419-SKU,Male,14,102.74,Month-to-month,1
+1420-SKU,Male,12,18.95,Month-to-month,0
+1421-SKU,Male,5,58.29,Month-to-month,1
+1422-SKU,Male,32,108.72,One year,0
+1423-SKU,Male,43,92.03,Two year,0
+1424-SKU,Male,69,72.28,Month-to-month,0
+1425-SKU,Female,45,70.96,Month-to-month,0
+1426-SKU,Female,9,52.78,Two year,0
+1427-SKU,Male,49,70.05,Two year,0
+1428-SKU,Male,33,83.54,Two year,0
+1429-SKU,Female,18,59.84,Two year,0
+1430-SKU,Male,9,89.42,Month-to-month,1
+1431-SKU,Male,62,104.12,One year,1
+1432-SKU,Male,57,33.47,One year,0
+1433-SKU,Female,29,63.15,Month-to-month,1
+1434-SKU,Female,25,58.8,Month-to-month,0
+1435-SKU,Female,15,86.75,One year,1
+1436-SKU,Female,6,42.99,Month-to-month,1
+1437-SKU,Female,42,82.03,Two year,0
+1438-SKU,Male,29,105.75,One year,1
+1439-SKU,Female,4,59.81,Two year,1
+1440-SKU,Male,57,109.1,Month-to-month,0
+1441-SKU,Male,49,117.32,Month-to-month,1
+1442-SKU,Female,44,28.61,One year,0
+1443-SKU,Female,14,41.31,Month-to-month,1
+1444-SKU,Male,3,113.04,One year,1
+1445-SKU,Male,62,113.83,Two year,0
+1446-SKU,Male,64,27.77,Month-to-month,0
+1447-SKU,Female,45,19.5,Month-to-month,1
+1448-SKU,Female,58,34.11,Month-to-month,0
+1449-SKU,Female,20,117.6,Month-to-month,1
+1450-SKU,Female,58,36.0,Two year,0
+1451-SKU,Female,57,68.25,Two year,0
+1452-SKU,Male,68,102.84,One year,0
+1453-SKU,Female,52,20.04,One year,0
+1454-SKU,Male,37,78.45,Month-to-month,1
+1455-SKU,Male,8,45.7,Two year,0
+1456-SKU,Male,44,104.23,One year,0
+1457-SKU,Female,5,46.35,One year,1
+1458-SKU,Female,69,86.68,Two year,0
+1459-SKU,Female,31,85.42,Month-to-month,0
+1460-SKU,Male,45,40.15,Two year,0
+1461-SKU,Male,9,21.48,Month-to-month,1
+1462-SKU,Male,32,58.92,Month-to-month,0
+1463-SKU,Male,33,46.92,Month-to-month,0
+1464-SKU,Male,67,98.9,Two year,0
+1465-SKU,Male,30,98.04,Two year,0
+1466-SKU,Female,29,63.7,One year,0
+1467-SKU,Female,3,78.65,One year,1
+1468-SKU,Female,57,78.43,One year,0
+1469-SKU,Female,30,100.72,Two year,1
+1470-SKU,Male,9,60.5,Month-to-month,1
+1471-SKU,Male,26,45.54,Month-to-month,1
+1472-SKU,Female,2,44.5,Month-to-month,1
+1473-SKU,Male,62,71.62,Two year,0
+1474-SKU,Female,3,62.91,One year,1
+1475-SKU,Female,46,62.01,Month-to-month,0
+1476-SKU,Female,68,27.11,Month-to-month,0
+1477-SKU,Male,25,89.86,Two year,0
+1478-SKU,Female,51,39.37,Month-to-month,0
+1479-SKU,Female,13,37.7,One year,0
+1480-SKU,Female,44,59.28,Two year,0
+1481-SKU,Male,35,40.78,Month-to-month,0
+1482-SKU,Male,55,76.39,Month-to-month,0
+1483-SKU,Female,9,55.15,One year,0
+1484-SKU,Male,2,62.89,Two year,0
+1485-SKU,Male,61,71.72,Month-to-month,1
+1486-SKU,Male,41,38.35,Two year,1
+1487-SKU,Male,44,33.58,Month-to-month,0
+1488-SKU,Male,64,106.04,Month-to-month,0
+1489-SKU,Male,31,61.37,One year,1
+1490-SKU,Male,47,59.21,Two year,1
+1491-SKU,Male,2,21.56,Month-to-month,1
+1492-SKU,Male,69,67.8,Two year,0
+1493-SKU,Male,58,73.42,One year,0
+1494-SKU,Female,44,73.88,Month-to-month,0
+1495-SKU,Female,56,88.7,Month-to-month,0
+1496-SKU,Male,43,35.75,Two year,0
+1497-SKU,Female,34,43.22,Month-to-month,1
+1498-SKU,Female,30,99.07,Month-to-month,1
+1499-SKU,Male,71,112.72,Month-to-month,0
+1500-SKU,Male,70,31.59,Two year,0
+1501-SKU,Male,55,67.76,One year,0
+1502-SKU,Female,67,39.42,Two year,0
+1503-SKU,Female,13,24.01,Month-to-month,1
+1504-SKU,Male,3,50.55,One year,1
+1505-SKU,Male,26,32.37,One year,0
+1506-SKU,Male,57,88.99,Two year,0
+1507-SKU,Female,24,71.37,Two year,0
+1508-SKU,Female,53,32.38,Month-to-month,0
+1509-SKU,Female,70,18.92,One year,0
+1510-SKU,Female,43,98.82,Month-to-month,1
+1511-SKU,Male,60,35.62,Month-to-month,0
+1512-SKU,Male,58,78.62,Month-to-month,0
+1513-SKU,Male,49,51.69,Month-to-month,1
+1514-SKU,Male,42,76.55,Month-to-month,1
+1515-SKU,Female,66,49.57,One year,0
+1516-SKU,Female,11,26.69,Month-to-month,0
+1517-SKU,Male,18,40.3,One year,0
+1518-SKU,Male,52,36.81,Month-to-month,0
+1519-SKU,Female,46,60.8,Month-to-month,0
+1520-SKU,Male,44,83.83,Two year,0
+1521-SKU,Female,22,44.38,Month-to-month,0
+1522-SKU,Male,53,19.21,Month-to-month,0
+1523-SKU,Male,59,69.89,One year,0
+1524-SKU,Male,30,78.58,Month-to-month,1
+1525-SKU,Male,8,114.29,Month-to-month,1
+1526-SKU,Male,57,76.95,Month-to-month,1
+1527-SKU,Male,20,65.12,Two year,1
+1528-SKU,Male,25,75.34,One year,0
+1529-SKU,Female,19,110.79,One year,1
+1530-SKU,Female,5,100.84,One year,1
+1531-SKU,Female,72,50.3,Month-to-month,0
+1532-SKU,Female,27,41.73,Month-to-month,1
+1533-SKU,Female,40,44.26,Two year,0
+1534-SKU,Male,26,68.44,Month-to-month,1
+1535-SKU,Male,27,92.4,Month-to-month,0
+1536-SKU,Female,62,68.32,Month-to-month,1
+1537-SKU,Male,50,24.78,Month-to-month,0
+1538-SKU,Female,42,90.36,Two year,0
+1539-SKU,Female,29,98.6,Month-to-month,1
+1540-SKU,Male,39,46.95,Month-to-month,0
+1541-SKU,Male,60,84.41,Month-to-month,0
+1542-SKU,Male,41,60.66,Two year,0
+1543-SKU,Female,33,106.91,Month-to-month,1
+1544-SKU,Male,16,102.52,Month-to-month,1
+1545-SKU,Female,23,70.54,One year,0
+1546-SKU,Female,7,87.15,One year,1
+1547-SKU,Female,26,106.33,Month-to-month,1
+1548-SKU,Male,12,67.57,Month-to-month,1
+1549-SKU,Male,72,49.33,Month-to-month,0
+1550-SKU,Female,5,93.37,Month-to-month,1
+1551-SKU,Male,69,40.01,Month-to-month,0
+1552-SKU,Male,49,56.85,Month-to-month,0
+1553-SKU,Male,26,104.57,Month-to-month,1
+1554-SKU,Female,5,90.44,Month-to-month,1
+1555-SKU,Female,22,58.38,One year,0
+1556-SKU,Male,13,39.47,Two year,0
+1557-SKU,Female,28,53.6,One year,0
+1558-SKU,Male,33,46.41,Month-to-month,0
+1559-SKU,Male,23,35.61,Month-to-month,0
+1560-SKU,Male,18,92.33,Two year,0
+1561-SKU,Male,30,43.21,Month-to-month,0
+1562-SKU,Female,26,63.42,Month-to-month,1
+1563-SKU,Female,16,56.59,One year,0
+1564-SKU,Female,39,116.21,One year,1
+1565-SKU,Male,33,57.11,One year,0
+1566-SKU,Male,26,26.0,Month-to-month,1
+1567-SKU,Male,48,26.98,Month-to-month,0
+1568-SKU,Female,65,77.08,Two year,0
+1569-SKU,Male,38,77.94,Month-to-month,1
+1570-SKU,Female,2,59.88,One year,1
+1571-SKU,Female,6,61.18,One year,1
+1572-SKU,Female,46,23.39,One year,1
+1573-SKU,Female,50,69.65,Month-to-month,1
+1574-SKU,Female,38,68.47,Month-to-month,1
+1575-SKU,Female,18,32.95,One year,0
+1576-SKU,Male,27,28.38,Two year,0
+1577-SKU,Male,41,30.36,Two year,0
+1578-SKU,Female,72,28.1,Month-to-month,0
+1579-SKU,Female,17,78.97,Month-to-month,1
+1580-SKU,Male,62,37.65,Two year,0
+1581-SKU,Female,29,43.14,One year,0
+1582-SKU,Female,58,35.36,Two year,0
+1583-SKU,Male,70,113.78,Month-to-month,0
+1584-SKU,Female,22,103.46,One year,1
+1585-SKU,Female,6,41.05,One year,1
+1586-SKU,Female,26,50.76,One year,1
+1587-SKU,Male,39,38.99,Month-to-month,1
+1588-SKU,Male,12,67.19,Month-to-month,1
+1589-SKU,Male,14,19.96,One year,0
+1590-SKU,Female,22,85.14,Month-to-month,1
+1591-SKU,Female,51,70.32,Month-to-month,0
+1592-SKU,Male,23,107.86,Two year,0
+1593-SKU,Female,48,34.44,Month-to-month,0
+1594-SKU,Female,71,98.41,Two year,0
+1595-SKU,Female,50,97.2,Month-to-month,1
+1596-SKU,Female,13,30.72,One year,0
+1597-SKU,Female,10,57.86,Two year,0
+1598-SKU,Male,55,35.02,Month-to-month,0
+1599-SKU,Female,9,43.47,Month-to-month,1
+1600-SKU,Male,52,44.32,Month-to-month,0
+1601-SKU,Female,2,73.62,Month-to-month,1
+1602-SKU,Male,25,59.14,One year,0
+1603-SKU,Female,13,112.77,Two year,0
+1604-SKU,Male,51,30.64,Month-to-month,0
+1605-SKU,Female,58,115.37,Month-to-month,1
+1606-SKU,Male,34,41.06,Month-to-month,0
+1607-SKU,Female,35,95.29,One year,1
+1608-SKU,Male,3,51.9,Month-to-month,1
+1609-SKU,Female,59,32.31,One year,0
+1610-SKU,Male,70,103.79,One year,0
+1611-SKU,Male,48,48.89,One year,0
+1612-SKU,Female,64,83.89,Month-to-month,0
+1613-SKU,Female,19,74.64,One year,1
+1614-SKU,Male,67,65.18,Month-to-month,0
+1615-SKU,Female,5,67.58,Month-to-month,1
+1616-SKU,Male,67,91.22,Two year,0
+1617-SKU,Male,11,26.78,One year,0
+1618-SKU,Male,68,84.82,Month-to-month,0
+1619-SKU,Female,69,107.58,Month-to-month,1
+1620-SKU,Male,1,23.78,Month-to-month,1
+1621-SKU,Male,63,32.07,Month-to-month,1
+1622-SKU,Female,29,89.66,Month-to-month,1
+1623-SKU,Female,12,61.73,Month-to-month,1
+1624-SKU,Female,41,58.35,Month-to-month,1
+1625-SKU,Female,2,31.7,One year,0
+1626-SKU,Male,37,68.68,One year,0
+1627-SKU,Male,45,30.65,One year,0
+1628-SKU,Male,48,65.66,Month-to-month,0
+1629-SKU,Male,24,94.36,Two year,0
+1630-SKU,Female,22,43.83,Two year,0
+1631-SKU,Male,11,66.08,Two year,0
+1632-SKU,Male,58,117.2,Two year,1
+1633-SKU,Female,46,86.67,Two year,1
+1634-SKU,Male,29,102.14,Month-to-month,1
+1635-SKU,Male,35,59.48,Month-to-month,0
+1636-SKU,Male,15,94.79,One year,1
+1637-SKU,Male,60,22.05,One year,0
+1638-SKU,Male,42,30.29,One year,0
+1639-SKU,Male,43,38.31,Month-to-month,1
+1640-SKU,Female,49,58.2,Month-to-month,1
+1641-SKU,Female,64,102.57,Month-to-month,0
+1642-SKU,Male,32,52.63,Two year,0
+1643-SKU,Male,64,83.46,One year,0
+1644-SKU,Female,2,88.93,Month-to-month,1
+1645-SKU,Male,24,76.62,Month-to-month,1
+1646-SKU,Male,66,53.72,Month-to-month,0
+1647-SKU,Male,38,75.71,Two year,0
+1648-SKU,Female,31,52.23,One year,0
+1649-SKU,Male,26,26.39,Two year,0
+1650-SKU,Female,29,117.28,Month-to-month,1
+1651-SKU,Male,67,30.72,One year,0
+1652-SKU,Female,25,25.23,Month-to-month,1
+1653-SKU,Female,48,105.85,One year,1
+1654-SKU,Male,65,48.18,Month-to-month,0
+1655-SKU,Female,53,83.03,Month-to-month,0
+1656-SKU,Male,67,50.9,One year,0
+1657-SKU,Female,18,57.15,Two year,0
+1658-SKU,Male,9,44.21,Month-to-month,1
+1659-SKU,Male,38,52.3,Two year,0
+1660-SKU,Female,21,59.07,Month-to-month,0
+1661-SKU,Male,65,90.04,Month-to-month,0
+1662-SKU,Male,21,69.15,Month-to-month,0
+1663-SKU,Female,27,112.36,Month-to-month,1
+1664-SKU,Male,70,22.19,Month-to-month,0
+1665-SKU,Male,44,68.31,Month-to-month,0
+1666-SKU,Female,28,76.42,Month-to-month,0
+1667-SKU,Female,45,110.02,Two year,0
+1668-SKU,Male,17,22.92,Month-to-month,1
+1669-SKU,Male,40,75.35,Two year,0
+1670-SKU,Female,3,103.36,Month-to-month,1
+1671-SKU,Female,66,42.19,One year,0
+1672-SKU,Male,46,105.63,Month-to-month,0
+1673-SKU,Female,30,19.9,Month-to-month,1
+1674-SKU,Male,69,91.25,Month-to-month,0
+1675-SKU,Male,9,111.31,Month-to-month,1
+1676-SKU,Male,11,83.72,Month-to-month,1
+1677-SKU,Male,69,61.9,One year,0
+1678-SKU,Male,66,22.49,Two year,0
+1679-SKU,Female,31,110.01,Two year,0
+1680-SKU,Female,33,65.03,One year,1
+1681-SKU,Female,39,20.9,Month-to-month,1
+1682-SKU,Female,46,86.98,Month-to-month,0
+1683-SKU,Male,37,66.18,Month-to-month,0
+1684-SKU,Male,60,30.43,Month-to-month,0
+1685-SKU,Male,31,39.43,Month-to-month,0
+1686-SKU,Male,11,24.45,Month-to-month,1
+1687-SKU,Female,2,75.43,Month-to-month,1
+1688-SKU,Male,27,80.2,Month-to-month,1
+1689-SKU,Male,2,68.57,Two year,1
+1690-SKU,Female,21,99.71,Two year,0
+1691-SKU,Female,58,104.1,Month-to-month,1
+1692-SKU,Female,5,79.56,Two year,1
+1693-SKU,Female,52,19.28,Two year,0
+1694-SKU,Male,45,87.52,Month-to-month,1
+1695-SKU,Male,20,59.8,Month-to-month,1
+1696-SKU,Female,61,74.56,Month-to-month,0
+1697-SKU,Male,38,82.91,Two year,0
+1698-SKU,Male,20,53.02,Two year,0
+1699-SKU,Male,25,109.71,Month-to-month,0
+1700-SKU,Female,2,31.4,Month-to-month,1
+1701-SKU,Male,32,85.15,One year,0
+1702-SKU,Female,26,18.44,Month-to-month,0
+1703-SKU,Male,70,110.47,Month-to-month,1
+1704-SKU,Male,41,29.25,Two year,0
+1705-SKU,Male,67,27.49,One year,0
+1706-SKU,Female,1,51.3,Two year,0
+1707-SKU,Male,51,55.36,Two year,0
+1708-SKU,Female,5,39.43,One year,1
+1709-SKU,Female,13,76.51,Month-to-month,1
+1710-SKU,Female,19,62.29,One year,0
+1711-SKU,Male,12,21.42,Month-to-month,1
+1712-SKU,Male,48,49.97,One year,0
+1713-SKU,Male,25,99.04,Month-to-month,1
+1714-SKU,Male,57,86.97,One year,0
+1715-SKU,Female,35,90.49,Month-to-month,1
+1716-SKU,Female,5,87.81,Month-to-month,1
+1717-SKU,Female,22,49.1,Month-to-month,1
+1718-SKU,Male,57,27.97,Month-to-month,0
+1719-SKU,Female,47,45.25,One year,0
+1720-SKU,Male,54,101.18,One year,0
+1721-SKU,Female,3,116.05,Month-to-month,1
+1722-SKU,Male,53,67.38,Month-to-month,0
+1723-SKU,Male,31,18.97,Month-to-month,0
+1724-SKU,Female,69,32.0,Month-to-month,0
+1725-SKU,Female,33,50.21,Month-to-month,0
+1726-SKU,Female,72,75.86,Two year,0
+1727-SKU,Female,50,25.51,Month-to-month,0
+1728-SKU,Male,16,112.34,Month-to-month,1
+1729-SKU,Female,39,54.51,Month-to-month,0
+1730-SKU,Female,46,109.26,Month-to-month,0
+1731-SKU,Female,47,96.05,Month-to-month,0
+1732-SKU,Male,44,93.54,One year,0
+1733-SKU,Male,9,78.67,Month-to-month,1
+1734-SKU,Female,50,80.68,Month-to-month,1
+1735-SKU,Male,60,81.8,Month-to-month,0
+1736-SKU,Female,15,80.87,Month-to-month,1
+1737-SKU,Male,36,73.37,Month-to-month,1
+1738-SKU,Male,63,116.64,Two year,0
+1739-SKU,Male,69,91.23,One year,0
+1740-SKU,Male,41,95.69,One year,0
+1741-SKU,Female,24,105.25,Month-to-month,1
+1742-SKU,Female,49,39.56,Month-to-month,1
+1743-SKU,Female,18,26.38,Month-to-month,0
+1744-SKU,Male,7,66.29,One year,0
+1745-SKU,Female,4,69.41,One year,0
+1746-SKU,Female,69,100.92,Month-to-month,1
+1747-SKU,Female,60,62.38,Month-to-month,0
+1748-SKU,Male,55,75.09,Month-to-month,1
+1749-SKU,Male,16,70.71,Two year,1
+1750-SKU,Male,29,21.82,One year,0
+1751-SKU,Female,23,79.52,Month-to-month,1
+1752-SKU,Female,14,100.8,Month-to-month,0
+1753-SKU,Female,49,33.75,One year,0
+1754-SKU,Male,33,77.43,Month-to-month,0
+1755-SKU,Male,25,77.36,Month-to-month,1
+1756-SKU,Female,21,34.42,Month-to-month,1
+1757-SKU,Male,17,30.35,One year,0
+1758-SKU,Male,23,116.01,Month-to-month,1
+1759-SKU,Male,57,57.37,Month-to-month,0
+1760-SKU,Male,58,40.74,Two year,0
+1761-SKU,Female,14,35.13,Month-to-month,1
+1762-SKU,Male,20,84.76,Month-to-month,1
+1763-SKU,Male,30,78.94,Month-to-month,1
+1764-SKU,Male,19,82.36,Month-to-month,1
+1765-SKU,Male,53,26.8,Two year,0
+1766-SKU,Female,56,107.35,Month-to-month,0
+1767-SKU,Female,23,56.93,Month-to-month,1
+1768-SKU,Male,62,49.34,One year,0
+1769-SKU,Male,33,64.24,One year,0
+1770-SKU,Male,18,57.01,One year,0
+1771-SKU,Male,33,104.36,Month-to-month,1
+1772-SKU,Male,32,110.93,Month-to-month,1
+1773-SKU,Male,61,48.35,One year,0
+1774-SKU,Female,54,104.39,Month-to-month,1
+1775-SKU,Male,17,96.15,Two year,0
+1776-SKU,Female,19,111.08,Two year,0
+1777-SKU,Female,70,42.58,Two year,0
+1778-SKU,Male,34,75.7,Month-to-month,0
+1779-SKU,Female,25,45.45,Month-to-month,0
+1780-SKU,Female,68,100.41,Two year,0
+1781-SKU,Female,11,18.53,Month-to-month,1
+1782-SKU,Female,16,74.48,Month-to-month,1
+1783-SKU,Female,61,51.92,Two year,0
+1784-SKU,Female,7,50.27,Two year,1
+1785-SKU,Male,16,82.49,Month-to-month,1
+1786-SKU,Female,16,103.15,Month-to-month,1
+1787-SKU,Female,40,78.92,Month-to-month,1
+1788-SKU,Female,12,103.32,Two year,1
+1789-SKU,Male,35,44.46,Two year,0
+1790-SKU,Female,21,69.95,Month-to-month,0
+1791-SKU,Male,50,63.05,Month-to-month,0
+1792-SKU,Female,43,19.16,Two year,0
+1793-SKU,Male,17,73.68,Month-to-month,1
+1794-SKU,Male,32,84.15,Month-to-month,1
+1795-SKU,Female,41,77.19,Two year,0
+1796-SKU,Female,6,91.63,Month-to-month,1
+1797-SKU,Male,27,75.13,One year,0
+1798-SKU,Female,20,24.68,Month-to-month,0
+1799-SKU,Male,25,29.64,Month-to-month,0
+1800-SKU,Male,66,77.65,Two year,0
+1801-SKU,Male,9,45.5,Month-to-month,1
+1802-SKU,Male,53,25.96,Two year,0
+1803-SKU,Male,61,60.96,One year,0
+1804-SKU,Female,38,73.43,Month-to-month,0
+1805-SKU,Male,3,50.87,Month-to-month,1
+1806-SKU,Male,70,90.04,Month-to-month,1
+1807-SKU,Female,55,82.38,Month-to-month,0
+1808-SKU,Male,1,51.28,Month-to-month,1
+1809-SKU,Female,70,93.49,Month-to-month,0
+1810-SKU,Female,45,82.87,Month-to-month,1
+1811-SKU,Female,47,81.74,One year,0
+1812-SKU,Male,26,73.34,One year,0
+1813-SKU,Male,14,19.14,One year,0
+1814-SKU,Male,54,87.65,Month-to-month,0
+1815-SKU,Female,71,55.6,Month-to-month,0
+1816-SKU,Male,46,112.26,One year,0
+1817-SKU,Female,31,99.8,Month-to-month,1
+1818-SKU,Male,59,76.77,Month-to-month,1
+1819-SKU,Female,29,43.22,Two year,0
+1820-SKU,Male,17,38.37,Two year,0
+1821-SKU,Male,14,52.04,Month-to-month,0
+1822-SKU,Male,36,65.66,Month-to-month,1
+1823-SKU,Female,58,47.61,Two year,0
+1824-SKU,Female,24,69.49,One year,0
+1825-SKU,Male,63,34.54,Two year,0
+1826-SKU,Male,25,115.77,Two year,0
+1827-SKU,Female,59,28.79,Two year,0
+1828-SKU,Female,32,111.19,Month-to-month,1
+1829-SKU,Female,18,109.36,Month-to-month,1
+1830-SKU,Male,37,70.54,One year,0
+1831-SKU,Female,26,90.49,One year,0
+1832-SKU,Male,9,61.6,One year,0
+1833-SKU,Female,64,81.0,Month-to-month,0
+1834-SKU,Male,72,52.06,Month-to-month,0
+1835-SKU,Female,20,48.12,Two year,0
+1836-SKU,Female,54,75.82,One year,0
+1837-SKU,Female,30,67.81,Two year,0
+1838-SKU,Female,53,75.95,Two year,0
+1839-SKU,Female,63,46.67,One year,0
+1840-SKU,Male,11,54.7,One year,0
+1841-SKU,Female,31,26.39,Two year,0
+1842-SKU,Female,49,23.23,One year,0
+1843-SKU,Female,19,43.35,One year,0
+1844-SKU,Male,12,25.42,Month-to-month,1
+1845-SKU,Female,15,28.38,Month-to-month,1
+1846-SKU,Male,31,99.29,One year,1
+1847-SKU,Female,43,21.89,Month-to-month,0
+1848-SKU,Female,37,83.89,Month-to-month,1
+1849-SKU,Male,29,45.26,Month-to-month,1
+1850-SKU,Female,26,105.15,Month-to-month,1
+1851-SKU,Male,2,66.5,Month-to-month,1
+1852-SKU,Male,15,48.56,Month-to-month,0
+1853-SKU,Female,4,69.76,Two year,0
+1854-SKU,Male,50,56.2,Month-to-month,0
+1855-SKU,Female,38,74.43,Month-to-month,0
+1856-SKU,Female,23,29.45,Month-to-month,0
+1857-SKU,Male,59,117.7,One year,0
+1858-SKU,Male,28,60.56,Month-to-month,1
+1859-SKU,Male,66,52.82,Two year,0
+1860-SKU,Male,8,89.02,One year,1
+1861-SKU,Female,29,54.39,Two year,0
+1862-SKU,Female,11,101.33,Month-to-month,1
+1863-SKU,Male,18,63.43,One year,1
+1864-SKU,Female,55,89.96,Month-to-month,0
+1865-SKU,Female,50,28.75,Two year,0
+1866-SKU,Female,14,102.61,One year,0
+1867-SKU,Female,9,91.57,Month-to-month,1
+1868-SKU,Male,11,39.17,Month-to-month,1
+1869-SKU,Male,63,32.53,Month-to-month,0
+1870-SKU,Female,67,49.63,One year,0
+1871-SKU,Male,53,115.61,Month-to-month,0
+1872-SKU,Male,39,43.68,One year,0
+1873-SKU,Male,56,63.61,Month-to-month,0
+1874-SKU,Female,28,21.0,One year,0
+1875-SKU,Female,39,57.72,Two year,0
+1876-SKU,Female,25,75.13,Two year,1
+1877-SKU,Male,21,113.31,Two year,1
+1878-SKU,Female,10,69.67,Month-to-month,1
+1879-SKU,Female,43,99.91,Month-to-month,1
+1880-SKU,Male,15,72.71,One year,1
+1881-SKU,Female,48,22.08,Month-to-month,0
+1882-SKU,Female,21,49.5,Month-to-month,0
+1883-SKU,Male,60,75.55,Month-to-month,0
+1884-SKU,Male,50,113.06,Month-to-month,1
+1885-SKU,Male,23,103.91,Month-to-month,1
+1886-SKU,Female,13,40.84,Two year,0
+1887-SKU,Female,69,40.01,Month-to-month,0
+1888-SKU,Female,4,38.12,One year,1
+1889-SKU,Male,72,110.25,Month-to-month,1
+1890-SKU,Male,9,103.27,One year,1
+1891-SKU,Female,35,95.49,Month-to-month,1
+1892-SKU,Female,21,57.27,Two year,0
+1893-SKU,Male,58,68.44,Two year,0
+1894-SKU,Male,18,64.43,Month-to-month,1
+1895-SKU,Male,72,43.34,Two year,0
+1896-SKU,Male,43,68.5,Two year,0
+1897-SKU,Female,6,21.05,Two year,0
+1898-SKU,Male,67,31.18,Two year,0
+1899-SKU,Female,12,106.66,Month-to-month,1
+1900-SKU,Female,12,93.17,One year,1
+1901-SKU,Female,66,60.29,Month-to-month,0
+1902-SKU,Male,2,69.72,Month-to-month,1
+1903-SKU,Male,15,55.0,Two year,0
+1904-SKU,Male,23,92.08,Month-to-month,1
+1905-SKU,Male,29,96.42,One year,0
+1906-SKU,Female,7,94.33,Two year,0
+1907-SKU,Male,28,90.26,Two year,0
+1908-SKU,Male,14,38.45,Two year,0
+1909-SKU,Female,44,51.8,Month-to-month,0
+1910-SKU,Male,30,64.98,Month-to-month,1
+1911-SKU,Female,32,51.08,Month-to-month,1
+1912-SKU,Female,70,93.49,Month-to-month,0
+1913-SKU,Female,6,50.94,Month-to-month,1
+1914-SKU,Female,27,31.82,Month-to-month,0
+1915-SKU,Female,24,57.9,Two year,0
+1916-SKU,Female,34,115.99,One year,0
+1917-SKU,Female,40,40.59,Month-to-month,0
+1918-SKU,Female,47,79.22,One year,0
+1919-SKU,Male,24,61.3,Month-to-month,1
+1920-SKU,Male,65,25.1,Month-to-month,0
+1921-SKU,Male,18,66.79,Two year,0
+1922-SKU,Male,44,88.22,One year,1
+1923-SKU,Female,57,69.32,Two year,0
+1924-SKU,Male,28,105.21,Month-to-month,1
+1925-SKU,Female,71,46.89,Two year,0
+1926-SKU,Male,23,26.62,One year,0
+1927-SKU,Male,34,111.66,One year,1
+1928-SKU,Male,11,55.82,One year,1
+1929-SKU,Female,35,75.64,Two year,0
+1930-SKU,Male,42,97.2,One year,0
+1931-SKU,Female,28,50.43,One year,1
+1932-SKU,Female,24,89.62,Two year,0
+1933-SKU,Male,8,31.54,Two year,0
+1934-SKU,Male,53,47.13,Month-to-month,0
+1935-SKU,Male,72,32.47,One year,0
+1936-SKU,Female,4,99.12,Month-to-month,1
+1937-SKU,Male,5,40.26,Month-to-month,1
+1938-SKU,Female,49,89.74,One year,0
+1939-SKU,Female,30,112.33,Two year,0
+1940-SKU,Male,72,70.78,Two year,0
+1941-SKU,Male,63,72.0,Month-to-month,0
+1942-SKU,Female,47,64.1,Month-to-month,1
+1943-SKU,Female,26,50.59,Month-to-month,0
+1944-SKU,Female,57,65.57,Two year,0
+1945-SKU,Male,37,78.28,Two year,0
+1946-SKU,Female,7,116.6,One year,1
+1947-SKU,Male,40,111.78,Two year,0
+1948-SKU,Female,39,104.22,One year,1
+1949-SKU,Female,62,106.91,One year,0
+1950-SKU,Male,53,64.78,Month-to-month,0
+1951-SKU,Female,4,83.74,Month-to-month,1
+1952-SKU,Male,25,107.51,One year,0
+1953-SKU,Male,7,57.3,One year,1
+1954-SKU,Female,28,114.18,Month-to-month,0
+1955-SKU,Male,69,59.58,Two year,0
+1956-SKU,Male,67,78.11,Month-to-month,1
+1957-SKU,Female,20,88.98,Month-to-month,1
+1958-SKU,Male,11,113.06,One year,1
+1959-SKU,Male,67,42.46,One year,0
+1960-SKU,Male,7,92.61,One year,1
+1961-SKU,Female,23,70.08,Month-to-month,1
+1962-SKU,Male,61,44.86,Month-to-month,0
+1963-SKU,Female,71,95.66,One year,0
+1964-SKU,Female,34,73.22,One year,0
+1965-SKU,Male,19,84.1,Month-to-month,1
+1966-SKU,Male,58,50.29,One year,0
+1967-SKU,Male,9,66.13,Month-to-month,1
+1968-SKU,Female,48,79.74,One year,0
+1969-SKU,Male,41,58.49,Two year,0
+1970-SKU,Male,48,37.84,Month-to-month,1
+1971-SKU,Male,45,114.16,Month-to-month,1
+1972-SKU,Male,25,69.15,Two year,0
+1973-SKU,Male,25,91.39,One year,0
+1974-SKU,Female,19,59.1,One year,0
+1975-SKU,Female,39,53.51,Two year,0
+1976-SKU,Male,27,58.72,Two year,0
+1977-SKU,Male,63,58.92,Two year,0
+1978-SKU,Male,68,72.42,Month-to-month,0
+1979-SKU,Male,19,72.35,Month-to-month,1
+1980-SKU,Female,28,67.72,Month-to-month,1
+1981-SKU,Male,33,31.48,Month-to-month,0
+1982-SKU,Female,10,67.61,One year,0
+1983-SKU,Female,30,34.91,Month-to-month,1
+1984-SKU,Male,22,30.61,Two year,0
+1985-SKU,Female,3,111.26,One year,1
+1986-SKU,Female,48,78.5,One year,0
+1987-SKU,Female,2,83.95,Month-to-month,1
+1988-SKU,Female,54,58.18,Month-to-month,0
+1989-SKU,Male,6,108.9,Month-to-month,1
+1990-SKU,Male,40,81.79,Month-to-month,0
+1991-SKU,Female,2,94.92,Month-to-month,1
+1992-SKU,Male,2,54.86,One year,1
+1993-SKU,Male,55,114.0,Two year,0
+1994-SKU,Male,72,100.05,Two year,0
+1995-SKU,Male,60,103.39,One year,0
+1996-SKU,Male,6,35.22,Month-to-month,1
+1997-SKU,Female,19,45.1,Two year,0
+1998-SKU,Male,27,46.56,Two year,0
+1999-SKU,Male,1,45.09,Month-to-month,1
+2000-SKU,Male,33,103.54,One year,1
+2001-SKU,Male,40,21.19,Month-to-month,0
+2002-SKU,Female,32,25.61,Two year,1
+2003-SKU,Female,69,45.39,Two year,0
+2004-SKU,Female,17,37.99,Month-to-month,1
+2005-SKU,Female,8,41.19,Two year,0
+2006-SKU,Male,57,97.79,One year,0
+2007-SKU,Female,42,74.31,Two year,0
+2008-SKU,Male,9,18.58,Month-to-month,1
+2009-SKU,Male,35,60.93,Two year,0
+2010-SKU,Male,71,58.79,Month-to-month,0
+2011-SKU,Male,53,29.39,Month-to-month,0
+2012-SKU,Male,54,85.61,Month-to-month,0
+2013-SKU,Female,25,88.21,Two year,0
+2014-SKU,Female,67,90.09,Two year,0
+2015-SKU,Female,62,90.85,Two year,0
+2016-SKU,Female,55,18.01,Two year,0
+2017-SKU,Male,46,113.39,Month-to-month,1
+2018-SKU,Female,24,99.42,Month-to-month,1
+2019-SKU,Male,46,108.4,Month-to-month,1
+2020-SKU,Female,22,19.56,Month-to-month,0
+2021-SKU,Male,11,111.39,Month-to-month,1
+2022-SKU,Male,48,98.98,Month-to-month,0
+2023-SKU,Female,8,101.72,Month-to-month,1
+2024-SKU,Male,39,27.33,Month-to-month,0
+2025-SKU,Male,35,91.88,Month-to-month,0
+2026-SKU,Female,49,113.99,Month-to-month,1
+2027-SKU,Male,46,85.85,Two year,0
+2028-SKU,Female,38,75.06,Two year,0
+2029-SKU,Female,8,112.56,Two year,1
+2030-SKU,Female,54,62.29,Month-to-month,0
+2031-SKU,Male,37,77.93,Month-to-month,1
+2032-SKU,Male,40,65.63,Two year,0
+2033-SKU,Male,34,111.28,Month-to-month,1
+2034-SKU,Female,17,25.61,Month-to-month,1
+2035-SKU,Male,33,68.11,Month-to-month,0
+2036-SKU,Female,47,86.7,Month-to-month,1
+2037-SKU,Female,52,97.19,Month-to-month,0
+2038-SKU,Male,9,76.3,Month-to-month,1
+2039-SKU,Female,33,108.89,One year,1
+2040-SKU,Male,60,112.2,Month-to-month,0
+2041-SKU,Male,21,24.43,Month-to-month,0
+2042-SKU,Male,58,58.24,Two year,0
+2043-SKU,Male,69,20.35,Month-to-month,0
+2044-SKU,Male,10,50.94,Month-to-month,1
+2045-SKU,Female,6,71.69,Two year,0
+2046-SKU,Female,13,109.08,Month-to-month,1
+2047-SKU,Female,65,102.66,Month-to-month,0
+2048-SKU,Male,20,30.75,Month-to-month,1
+2049-SKU,Male,57,27.3,Month-to-month,0
+2050-SKU,Male,46,76.93,One year,0
+2051-SKU,Female,8,71.21,Two year,0
+2052-SKU,Male,10,44.64,Month-to-month,1
+2053-SKU,Female,67,107.95,One year,0
+2054-SKU,Female,11,110.74,Month-to-month,1
+2055-SKU,Male,12,58.26,Month-to-month,1
+2056-SKU,Male,10,107.03,One year,1
+2057-SKU,Female,25,56.39,Month-to-month,1
+2058-SKU,Male,49,91.68,Month-to-month,0
+2059-SKU,Female,49,65.59,Month-to-month,0
+2060-SKU,Male,11,30.26,Month-to-month,0
+2061-SKU,Male,62,110.79,Month-to-month,0
+2062-SKU,Female,36,63.41,Two year,0
+2063-SKU,Male,39,91.45,Month-to-month,1
+2064-SKU,Female,53,54.72,Month-to-month,1
+2065-SKU,Male,56,19.89,Month-to-month,0
+2066-SKU,Female,1,28.05,One year,1
+2067-SKU,Female,56,67.62,One year,0
+2068-SKU,Male,4,87.0,One year,0
+2069-SKU,Female,30,51.47,Two year,0
+2070-SKU,Male,12,87.55,Two year,0
+2071-SKU,Male,35,87.86,Month-to-month,0
+2072-SKU,Male,52,88.39,Month-to-month,1
+2073-SKU,Female,31,67.25,Two year,0
+2074-SKU,Female,68,109.49,Two year,0
+2075-SKU,Male,52,66.92,Two year,0
+2076-SKU,Male,7,63.03,Month-to-month,1
+2077-SKU,Female,22,37.94,Month-to-month,1
+2078-SKU,Male,56,48.77,Month-to-month,1
+2079-SKU,Male,58,22.23,One year,0
+2080-SKU,Female,64,81.35,Month-to-month,0
+2081-SKU,Male,12,42.85,Month-to-month,1
+2082-SKU,Female,7,48.42,Two year,0
+2083-SKU,Male,55,95.08,Month-to-month,1
+2084-SKU,Female,62,50.72,Two year,0
+2085-SKU,Male,55,42.22,Month-to-month,0
+2086-SKU,Male,36,34.91,Month-to-month,0
+2087-SKU,Female,24,95.49,Month-to-month,1
+2088-SKU,Male,44,30.97,Two year,0
+2089-SKU,Female,17,63.38,Month-to-month,0
+2090-SKU,Male,2,68.69,Month-to-month,1
+2091-SKU,Female,13,86.74,Two year,1
+2092-SKU,Female,31,81.33,Month-to-month,1
+2093-SKU,Female,28,99.07,One year,1
+2094-SKU,Female,60,22.48,One year,0
+2095-SKU,Male,27,47.64,Month-to-month,1
+2096-SKU,Male,15,46.01,One year,0
+2097-SKU,Female,33,32.6,Month-to-month,0
+2098-SKU,Female,20,46.92,One year,0
+2099-SKU,Female,42,48.98,Month-to-month,1
+2100-SKU,Male,12,70.19,One year,1
+2101-SKU,Male,23,84.37,Month-to-month,0
+2102-SKU,Male,72,56.11,One year,0
+2103-SKU,Male,14,89.95,Month-to-month,1
+2104-SKU,Female,25,51.62,Month-to-month,1
+2105-SKU,Female,31,47.03,Month-to-month,1
+2106-SKU,Female,54,72.12,Month-to-month,0
+2107-SKU,Male,5,20.37,Two year,0
+2108-SKU,Male,13,25.98,Month-to-month,1
+2109-SKU,Male,28,59.8,Two year,0
+2110-SKU,Female,43,112.29,Two year,1
+2111-SKU,Female,47,90.15,One year,0
+2112-SKU,Male,71,26.81,Month-to-month,0
+2113-SKU,Female,38,102.63,Month-to-month,1
+2114-SKU,Male,67,91.23,Two year,0
+2115-SKU,Male,62,79.09,Month-to-month,0
+2116-SKU,Female,39,100.03,Month-to-month,1
+2117-SKU,Male,37,58.41,One year,0
+2118-SKU,Female,8,40.15,Two year,0
+2119-SKU,Male,52,69.2,Two year,0
+2120-SKU,Female,33,72.88,Month-to-month,1
+2121-SKU,Female,42,71.83,One year,1
+2122-SKU,Female,27,74.51,Month-to-month,1
+2123-SKU,Male,8,112.87,Month-to-month,1
+2124-SKU,Male,23,108.22,Two year,1
+2125-SKU,Female,64,105.57,Month-to-month,0
+2126-SKU,Female,20,98.14,Month-to-month,1
+2127-SKU,Male,16,112.34,Month-to-month,1
+2128-SKU,Male,17,27.85,Two year,0
+2129-SKU,Male,19,44.51,Two year,1
+2130-SKU,Female,8,67.51,One year,1
+2131-SKU,Male,38,102.65,Two year,0
+2132-SKU,Male,38,68.52,Month-to-month,0
+2133-SKU,Female,53,92.8,Month-to-month,1
+2134-SKU,Male,31,31.9,Month-to-month,0
+2135-SKU,Male,44,43.24,Month-to-month,0
+2136-SKU,Male,60,91.18,Month-to-month,1
+2137-SKU,Female,17,34.47,Two year,0
+2138-SKU,Female,39,53.14,Month-to-month,1
+2139-SKU,Female,42,44.49,Month-to-month,0
+2140-SKU,Female,48,52.99,Month-to-month,0
+2141-SKU,Female,12,88.83,Month-to-month,1
+2142-SKU,Female,18,54.78,Two year,0
+2143-SKU,Female,6,73.53,Month-to-month,1
+2144-SKU,Male,43,27.99,Month-to-month,0
+2145-SKU,Male,35,98.5,Two year,0
+2146-SKU,Female,54,54.99,Month-to-month,0
+2147-SKU,Male,62,82.85,Month-to-month,0
+2148-SKU,Male,69,90.54,Month-to-month,1
+2149-SKU,Female,16,38.97,One year,0
+2150-SKU,Male,8,106.47,Two year,0
+2151-SKU,Male,31,79.62,Two year,0
+2152-SKU,Male,10,60.87,Month-to-month,1
+2153-SKU,Male,56,36.23,Two year,0
+2154-SKU,Male,70,112.23,Month-to-month,1
+2155-SKU,Female,20,93.51,Month-to-month,1
+2156-SKU,Female,5,38.8,Month-to-month,1
+2157-SKU,Female,23,51.77,Month-to-month,0
+2158-SKU,Male,9,98.97,Month-to-month,1
+2159-SKU,Female,58,87.57,One year,0
+2160-SKU,Male,59,94.58,Two year,0
+2161-SKU,Male,54,62.12,Month-to-month,1
+2162-SKU,Male,46,89.65,Month-to-month,0
+2163-SKU,Male,22,56.65,Month-to-month,1
+2164-SKU,Female,64,39.13,Month-to-month,0
+2165-SKU,Female,8,81.27,One year,1
+2166-SKU,Male,20,115.6,Month-to-month,1
+2167-SKU,Female,51,49.06,Two year,0
+2168-SKU,Male,39,64.1,Month-to-month,0
+2169-SKU,Female,37,85.4,Month-to-month,1
+2170-SKU,Female,50,72.15,Month-to-month,0
+2171-SKU,Male,34,102.34,Month-to-month,1
+2172-SKU,Female,33,94.17,Month-to-month,1
+2173-SKU,Male,31,23.83,One year,0
+2174-SKU,Female,54,117.84,Month-to-month,0
+2175-SKU,Male,44,93.24,One year,0
+2176-SKU,Male,34,104.39,Month-to-month,1
+2177-SKU,Female,71,83.12,Month-to-month,0
+2178-SKU,Female,62,103.63,Month-to-month,0
+2179-SKU,Male,23,29.24,Two year,0
+2180-SKU,Female,46,52.77,Month-to-month,1
+2181-SKU,Female,56,105.64,Two year,0
+2182-SKU,Male,7,38.17,Month-to-month,1
+2183-SKU,Male,61,25.82,Two year,0
+2184-SKU,Female,3,96.81,Month-to-month,1
+2185-SKU,Male,38,101.55,One year,1
+2186-SKU,Male,34,34.27,One year,0
+2187-SKU,Male,44,103.43,Two year,0
+2188-SKU,Female,30,86.68,Month-to-month,1
+2189-SKU,Female,17,70.01,Month-to-month,1
+2190-SKU,Male,59,101.03,Month-to-month,0
+2191-SKU,Female,10,59.92,Two year,0
+2192-SKU,Male,18,37.4,Month-to-month,1
+2193-SKU,Female,45,46.49,Two year,0
+2194-SKU,Male,59,68.52,Month-to-month,0
+2195-SKU,Male,62,71.13,Month-to-month,0
+2196-SKU,Female,59,98.56,Month-to-month,0
+2197-SKU,Male,49,97.14,Two year,0
+2198-SKU,Female,63,76.14,One year,0
+2199-SKU,Female,32,96.08,Two year,0
+2200-SKU,Male,10,37.18,Month-to-month,1
+2201-SKU,Male,11,23.01,One year,0
+2202-SKU,Female,70,105.36,One year,0
+2203-SKU,Male,62,25.56,Month-to-month,0
+2204-SKU,Male,47,42.67,Two year,0
+2205-SKU,Male,34,87.53,Two year,0
+2206-SKU,Male,17,58.94,Two year,0
+2207-SKU,Male,54,105.63,One year,0
+2208-SKU,Female,40,47.8,Month-to-month,1
+2209-SKU,Female,19,19.19,Month-to-month,1
+2210-SKU,Male,67,48.07,Two year,0
+2211-SKU,Male,53,75.81,Month-to-month,0
+2212-SKU,Male,64,55.59,One year,0
+2213-SKU,Female,47,71.49,One year,0
+2214-SKU,Male,6,105.66,One year,1
+2215-SKU,Female,16,109.25,Two year,1
+2216-SKU,Female,72,44.6,Month-to-month,0
+2217-SKU,Female,18,64.21,Month-to-month,0
+2218-SKU,Male,52,72.91,Month-to-month,0
+2219-SKU,Female,48,112.91,Month-to-month,0
+2220-SKU,Male,43,117.86,Month-to-month,0
+2221-SKU,Female,39,41.54,Month-to-month,0
+2222-SKU,Male,49,90.7,Two year,0
+2223-SKU,Female,12,55.8,Two year,0
+2224-SKU,Male,10,18.81,Month-to-month,1
+2225-SKU,Female,71,18.93,Month-to-month,0
+2226-SKU,Male,55,64.06,Two year,0
+2227-SKU,Male,1,66.83,Month-to-month,1
+2228-SKU,Male,49,20.26,Month-to-month,0
+2229-SKU,Male,36,86.69,Month-to-month,0
+2230-SKU,Female,21,47.4,One year,0
+2231-SKU,Female,37,73.99,Month-to-month,1
+2232-SKU,Male,24,48.09,Two year,0
+2233-SKU,Female,55,34.71,Month-to-month,1
+2234-SKU,Male,25,58.72,Month-to-month,1
+2235-SKU,Male,7,41.23,Month-to-month,1
+2236-SKU,Female,71,71.48,Month-to-month,0
+2237-SKU,Male,71,37.88,One year,0
+2238-SKU,Male,24,68.84,Two year,1
+2239-SKU,Female,11,33.74,Two year,0
+2240-SKU,Male,12,85.1,One year,0
+2241-SKU,Male,35,93.39,Two year,0
+2242-SKU,Male,63,29.04,Two year,0
+2243-SKU,Male,68,64.78,Two year,0
+2244-SKU,Female,57,25.09,Month-to-month,0
+2245-SKU,Female,13,77.82,Month-to-month,1
+2246-SKU,Female,23,44.44,Month-to-month,1
+2247-SKU,Male,39,70.76,One year,0
+2248-SKU,Male,12,69.75,Month-to-month,1
+2249-SKU,Female,34,110.44,Month-to-month,0
+2250-SKU,Male,71,72.91,Two year,0
+2251-SKU,Male,31,76.3,Two year,0
+2252-SKU,Male,62,58.17,Two year,0
+2253-SKU,Male,13,112.91,Month-to-month,1
+2254-SKU,Female,31,95.72,One year,1
+2255-SKU,Female,2,46.54,Month-to-month,1
+2256-SKU,Female,15,102.42,Month-to-month,1
+2257-SKU,Male,57,61.24,Month-to-month,0
+2258-SKU,Female,34,100.87,Month-to-month,1
+2259-SKU,Female,68,100.29,Month-to-month,1
+2260-SKU,Male,29,36.89,Two year,0
+2261-SKU,Male,66,88.11,Month-to-month,1
+2262-SKU,Female,16,47.06,One year,0
+2263-SKU,Female,39,47.75,Month-to-month,0
+2264-SKU,Female,37,47.63,Month-to-month,1
+2265-SKU,Female,21,90.56,Month-to-month,1
+2266-SKU,Male,44,40.98,Month-to-month,0
+2267-SKU,Female,19,18.09,One year,0
+2268-SKU,Female,71,89.52,Month-to-month,0
+2269-SKU,Male,8,35.12,Month-to-month,0
+2270-SKU,Female,66,28.45,Month-to-month,0
+2271-SKU,Male,41,41.75,Month-to-month,1
+2272-SKU,Male,70,55.99,Two year,0
+2273-SKU,Male,61,65.59,Month-to-month,0
+2274-SKU,Female,26,22.46,One year,0
+2275-SKU,Female,71,115.06,One year,0
+2276-SKU,Male,70,89.61,Two year,1
+2277-SKU,Female,29,50.32,Two year,0
+2278-SKU,Female,66,49.87,One year,0
+2279-SKU,Male,19,62.85,One year,1
+2280-SKU,Male,68,80.62,Two year,0
+2281-SKU,Female,58,32.64,Month-to-month,0
+2282-SKU,Male,70,36.89,Month-to-month,0
+2283-SKU,Female,57,103.94,Month-to-month,0
+2284-SKU,Female,37,43.63,Two year,0
+2285-SKU,Female,61,56.02,Two year,0
+2286-SKU,Female,30,105.13,Month-to-month,1
+2287-SKU,Male,71,84.31,One year,0
+2288-SKU,Male,25,52.17,Month-to-month,1
+2289-SKU,Male,65,86.37,Month-to-month,0
+2290-SKU,Male,6,19.97,Two year,0
+2291-SKU,Female,18,91.56,Month-to-month,0
+2292-SKU,Female,10,66.7,Month-to-month,1
+2293-SKU,Male,11,99.32,One year,1
+2294-SKU,Female,65,113.46,One year,0
+2295-SKU,Female,65,110.58,Month-to-month,0
+2296-SKU,Female,52,108.93,One year,0
+2297-SKU,Male,67,69.22,Month-to-month,0
+2298-SKU,Male,31,54.01,Month-to-month,0
+2299-SKU,Male,17,64.5,Month-to-month,1
+2300-SKU,Female,55,86.99,One year,0
+2301-SKU,Male,36,106.4,Month-to-month,1
+2302-SKU,Male,26,38.7,Two year,0
+2303-SKU,Male,53,109.82,Two year,0
+2304-SKU,Male,17,99.52,Two year,0
+2305-SKU,Male,25,115.89,Month-to-month,1
+2306-SKU,Male,2,106.03,Two year,1
+2307-SKU,Female,5,45.99,Month-to-month,1
+2308-SKU,Female,4,28.6,Month-to-month,1
+2309-SKU,Male,36,29.22,Month-to-month,1
+2310-SKU,Male,6,47.12,Month-to-month,1
+2311-SKU,Female,21,79.42,One year,0
+2312-SKU,Female,26,98.43,Month-to-month,1
+2313-SKU,Male,55,107.93,Month-to-month,0
+2314-SKU,Male,39,80.38,One year,0
+2315-SKU,Male,33,18.56,Month-to-month,0
+2316-SKU,Male,14,36.63,One year,0
+2317-SKU,Female,56,27.97,Month-to-month,0
+2318-SKU,Male,21,54.33,Two year,0
+2319-SKU,Male,46,68.14,Two year,0
+2320-SKU,Male,16,22.34,Month-to-month,1
+2321-SKU,Male,16,52.85,Month-to-month,1
+2322-SKU,Female,29,35.92,Month-to-month,0
+2323-SKU,Female,8,82.71,Two year,0
+2324-SKU,Female,3,64.43,Month-to-month,0
+2325-SKU,Male,19,67.53,Month-to-month,1
+2326-SKU,Male,66,60.77,Month-to-month,0
+2327-SKU,Female,22,113.6,Month-to-month,1
+2328-SKU,Male,46,39.47,Month-to-month,1
+2329-SKU,Male,13,69.67,Two year,1
+2330-SKU,Female,33,91.6,Month-to-month,1
+2331-SKU,Female,5,73.68,Month-to-month,1
+2332-SKU,Female,27,110.9,Two year,0
+2333-SKU,Female,24,55.8,Two year,0
+2334-SKU,Male,67,64.37,Month-to-month,1
+2335-SKU,Male,63,26.85,Month-to-month,0
+2336-SKU,Female,48,78.9,Month-to-month,1
+2337-SKU,Male,63,46.82,Two year,0
+2338-SKU,Female,12,34.03,Month-to-month,0
+2339-SKU,Female,28,72.45,Two year,0
+2340-SKU,Male,44,71.23,One year,1
+2341-SKU,Female,43,25.59,Month-to-month,0
+2342-SKU,Male,17,87.82,Month-to-month,1
+2343-SKU,Male,40,80.38,Month-to-month,0
+2344-SKU,Male,49,36.9,Month-to-month,0
+2345-SKU,Male,57,64.94,Month-to-month,0
+2346-SKU,Female,64,90.03,One year,1
+2347-SKU,Male,57,70.94,Two year,0
+2348-SKU,Female,70,57.55,One year,0
+2349-SKU,Female,43,50.23,One year,0
+2350-SKU,Female,23,79.04,Month-to-month,1
+2351-SKU,Female,27,111.91,Month-to-month,1
+2352-SKU,Male,58,85.17,Month-to-month,0
+2353-SKU,Male,37,25.47,One year,0
+2354-SKU,Female,6,64.07,Two year,0
+2355-SKU,Female,65,107.08,One year,0
+2356-SKU,Male,6,27.45,Month-to-month,1
+2357-SKU,Female,50,116.89,Month-to-month,1
+2358-SKU,Male,22,112.91,One year,1
+2359-SKU,Female,25,25.83,Month-to-month,0
+2360-SKU,Male,72,111.34,Two year,0
+2361-SKU,Female,51,54.31,Two year,0
+2362-SKU,Female,48,102.47,One year,0
+2363-SKU,Male,70,59.84,Month-to-month,0
+2364-SKU,Female,65,62.09,Month-to-month,0
+2365-SKU,Female,60,81.42,Month-to-month,0
+2366-SKU,Male,46,95.45,Month-to-month,0
+2367-SKU,Female,36,21.38,Month-to-month,0
+2368-SKU,Male,58,77.32,One year,0
+2369-SKU,Male,38,36.67,One year,0
+2370-SKU,Female,11,52.59,Month-to-month,1
+2371-SKU,Female,12,52.8,Month-to-month,0
+2372-SKU,Female,42,64.91,Month-to-month,0
+2373-SKU,Female,39,51.41,Month-to-month,0
+2374-SKU,Female,71,28.74,Two year,0
+2375-SKU,Female,11,32.56,Month-to-month,1
+2376-SKU,Female,36,21.34,Month-to-month,0
+2377-SKU,Male,52,65.02,Month-to-month,0
+2378-SKU,Female,31,113.44,Two year,1
+2379-SKU,Male,33,29.57,One year,0
+2380-SKU,Female,13,112.63,Month-to-month,1
+2381-SKU,Female,18,91.34,Month-to-month,1
+2382-SKU,Male,41,81.75,One year,0
+2383-SKU,Female,58,82.53,Two year,0
+2384-SKU,Female,56,100.67,Month-to-month,0
+2385-SKU,Male,24,28.69,Two year,0
+2386-SKU,Female,31,68.48,Two year,0
+2387-SKU,Female,55,87.71,Two year,0
+2388-SKU,Female,10,76.68,One year,1
+2389-SKU,Male,60,101.28,One year,0
+2390-SKU,Female,2,25.23,Month-to-month,1
+2391-SKU,Female,15,87.07,Two year,0
+2392-SKU,Female,3,71.4,Month-to-month,1
+2393-SKU,Female,43,55.92,One year,0
+2394-SKU,Male,31,52.03,Month-to-month,0
+2395-SKU,Male,70,80.08,One year,0
+2396-SKU,Female,67,107.1,Two year,0
+2397-SKU,Female,56,67.62,Month-to-month,0
+2398-SKU,Male,63,100.47,Two year,0
+2399-SKU,Male,15,58.22,Month-to-month,0
+2400-SKU,Female,10,28.24,Two year,0
+2401-SKU,Male,38,24.15,Month-to-month,0
+2402-SKU,Female,47,23.13,Month-to-month,0
+2403-SKU,Male,57,56.02,Two year,0
+2404-SKU,Male,50,51.72,Month-to-month,0
+2405-SKU,Male,71,89.79,Two year,0
+2406-SKU,Male,15,92.28,Month-to-month,1
+2407-SKU,Female,18,23.09,Month-to-month,1
+2408-SKU,Male,2,40.11,Month-to-month,1
+2409-SKU,Male,43,45.43,One year,0
+2410-SKU,Female,26,72.76,Month-to-month,0
+2411-SKU,Male,71,32.45,Month-to-month,0
+2412-SKU,Male,38,31.39,Month-to-month,1
+2413-SKU,Female,42,112.38,Month-to-month,1
+2414-SKU,Male,5,98.42,Two year,1
+2415-SKU,Female,11,36.07,Two year,0
+2416-SKU,Female,65,58.66,Month-to-month,0
+2417-SKU,Female,34,53.56,One year,1
+2418-SKU,Female,1,97.1,Month-to-month,1
+2419-SKU,Male,2,69.02,One year,0
+2420-SKU,Female,20,30.78,Two year,0
+2421-SKU,Male,61,91.9,Two year,0
+2422-SKU,Male,21,57.69,Month-to-month,1
+2423-SKU,Male,68,44.29,Two year,0
+2424-SKU,Male,12,55.55,Month-to-month,1
+2425-SKU,Male,22,67.78,Two year,0
+2426-SKU,Male,20,52.31,Month-to-month,1
+2427-SKU,Male,1,42.19,One year,1
+2428-SKU,Male,30,57.85,One year,0
+2429-SKU,Male,24,19.92,One year,0
+2430-SKU,Male,14,95.25,Month-to-month,1
+2431-SKU,Female,36,35.09,Two year,0
+2432-SKU,Female,69,22.39,Month-to-month,0
+2433-SKU,Female,24,83.37,One year,1
+2434-SKU,Male,60,95.39,Month-to-month,0
+2435-SKU,Female,55,99.38,Month-to-month,1
+2436-SKU,Female,24,67.35,Month-to-month,0
+2437-SKU,Female,24,38.54,Month-to-month,0
+2438-SKU,Male,54,91.72,Month-to-month,1
+2439-SKU,Male,26,87.97,Month-to-month,1
+2440-SKU,Male,66,42.63,Month-to-month,0
+2441-SKU,Male,38,108.34,Two year,0
+2442-SKU,Female,65,28.44,Two year,0
+2443-SKU,Female,51,116.27,Month-to-month,0
+2444-SKU,Female,35,104.02,Month-to-month,1
+2445-SKU,Female,43,86.79,Month-to-month,1
+2446-SKU,Male,29,111.87,Month-to-month,1
+2447-SKU,Male,37,90.23,One year,0
+2448-SKU,Male,58,37.05,One year,0
+2449-SKU,Female,54,62.22,Month-to-month,0
+2450-SKU,Male,39,25.15,Month-to-month,1
+2451-SKU,Male,42,56.97,Month-to-month,1
+2452-SKU,Female,28,92.16,Two year,0
+2453-SKU,Female,29,56.64,Two year,0
+2454-SKU,Male,43,51.03,Month-to-month,0
+2455-SKU,Male,3,77.54,Month-to-month,1
+2456-SKU,Male,10,105.22,Two year,0
+2457-SKU,Male,59,22.76,Two year,0
+2458-SKU,Male,14,56.55,Month-to-month,1
+2459-SKU,Male,47,33.82,Month-to-month,0
+2460-SKU,Female,42,87.54,Month-to-month,1
+2461-SKU,Female,32,28.57,One year,0
+2462-SKU,Female,32,84.48,Month-to-month,1
+2463-SKU,Male,42,46.62,Month-to-month,0
+2464-SKU,Female,32,37.89,One year,0
+2465-SKU,Male,26,111.64,Month-to-month,1
+2466-SKU,Male,1,19.85,Two year,0
+2467-SKU,Female,56,61.78,Month-to-month,0
+2468-SKU,Male,2,20.16,Month-to-month,1
+2469-SKU,Male,30,66.36,One year,0
+2470-SKU,Female,71,68.1,Month-to-month,0
+2471-SKU,Female,52,50.17,Two year,0
+2472-SKU,Female,9,31.22,Month-to-month,0
+2473-SKU,Male,22,55.64,Month-to-month,1
+2474-SKU,Female,34,85.23,One year,0
+2475-SKU,Female,49,96.24,Month-to-month,1
+2476-SKU,Male,1,71.08,Two year,0
+2477-SKU,Female,53,76.98,Month-to-month,0
+2478-SKU,Female,40,38.06,Month-to-month,1
+2479-SKU,Female,45,46.73,Month-to-month,0
+2480-SKU,Male,68,34.19,Month-to-month,0
+2481-SKU,Male,9,42.93,Two year,0
+2482-SKU,Male,22,40.49,Two year,0
+2483-SKU,Male,18,69.94,Month-to-month,1
+2484-SKU,Female,43,74.27,Month-to-month,0
+2485-SKU,Male,39,112.49,Two year,0
+2486-SKU,Male,6,37.56,Two year,0
+2487-SKU,Female,48,82.17,Month-to-month,0
+2488-SKU,Female,7,99.73,Month-to-month,1
+2489-SKU,Female,69,74.02,Month-to-month,0
+2490-SKU,Male,16,43.5,Two year,0
+2491-SKU,Male,1,44.26,Month-to-month,1
+2492-SKU,Male,37,21.93,Month-to-month,0
+2493-SKU,Female,37,48.54,Two year,0
+2494-SKU,Female,64,92.46,Month-to-month,0
+2495-SKU,Male,62,22.75,Month-to-month,0
+2496-SKU,Female,72,39.93,Month-to-month,0
+2497-SKU,Female,61,88.62,Month-to-month,0
+2498-SKU,Female,33,96.27,Month-to-month,1
+2499-SKU,Male,66,63.53,Month-to-month,0
+2500-SKU,Female,30,87.81,Month-to-month,1
+2501-SKU,Female,20,56.8,One year,0
+2502-SKU,Male,60,33.99,Two year,0
+2503-SKU,Male,24,57.81,Two year,0
+2504-SKU,Female,4,76.0,Month-to-month,1
+2505-SKU,Female,37,112.81,Month-to-month,1
+2506-SKU,Male,4,24.88,Month-to-month,1
+2507-SKU,Male,18,68.74,Month-to-month,1
+2508-SKU,Female,66,50.89,Month-to-month,0
+2509-SKU,Female,48,68.83,One year,0
+2510-SKU,Female,33,20.4,Month-to-month,1
+2511-SKU,Female,58,49.3,Month-to-month,0
+2512-SKU,Male,28,99.99,Month-to-month,1
+2513-SKU,Female,35,73.39,One year,0
+2514-SKU,Female,10,63.06,Month-to-month,0
+2515-SKU,Male,65,46.55,One year,0
+2516-SKU,Female,42,47.8,Month-to-month,0
+2517-SKU,Male,9,56.31,Two year,0
+2518-SKU,Female,60,101.56,Two year,0
+2519-SKU,Female,15,114.72,Month-to-month,1
+2520-SKU,Male,57,61.87,Month-to-month,0
+2521-SKU,Male,69,57.34,Month-to-month,0
+2522-SKU,Female,22,102.66,Month-to-month,1
+2523-SKU,Female,64,60.69,One year,0
+2524-SKU,Female,41,73.2,Two year,0
+2525-SKU,Male,71,41.09,One year,0
+2526-SKU,Female,56,92.35,Two year,0
+2527-SKU,Male,23,71.2,Month-to-month,0
+2528-SKU,Male,25,98.9,Month-to-month,1
+2529-SKU,Female,6,96.07,One year,1
+2530-SKU,Male,34,39.5,Month-to-month,0
+2531-SKU,Female,63,89.56,One year,0
+2532-SKU,Female,9,98.01,Month-to-month,1
+2533-SKU,Female,60,52.61,Month-to-month,0
+2534-SKU,Female,49,35.26,Two year,0
+2535-SKU,Female,51,18.26,Month-to-month,0
+2536-SKU,Male,60,63.09,Two year,0
+2537-SKU,Male,70,53.24,Two year,0
+2538-SKU,Female,37,73.49,Two year,0
+2539-SKU,Female,31,36.8,One year,0
+2540-SKU,Male,41,103.97,One year,0
+2541-SKU,Male,62,43.78,Two year,0
+2542-SKU,Male,58,40.64,Month-to-month,0
+2543-SKU,Male,14,66.07,Month-to-month,1
+2544-SKU,Female,36,67.89,One year,0
+2545-SKU,Female,36,39.51,Month-to-month,0
+2546-SKU,Male,8,45.19,Month-to-month,1
+2547-SKU,Female,26,34.97,Month-to-month,1
+2548-SKU,Male,36,89.85,One year,0
+2549-SKU,Female,48,95.01,Two year,0
+2550-SKU,Male,28,64.23,Month-to-month,1
+2551-SKU,Female,68,89.41,Two year,0
+2552-SKU,Male,62,91.59,One year,0
+2553-SKU,Male,51,31.83,Two year,0
+2554-SKU,Female,42,114.62,One year,1
+2555-SKU,Male,29,100.1,Two year,0
+2556-SKU,Female,10,38.45,Month-to-month,0
+2557-SKU,Female,39,36.62,Two year,0
+2558-SKU,Male,1,30.57,Month-to-month,1
+2559-SKU,Female,39,31.84,Two year,0
+2560-SKU,Female,21,92.82,Two year,0
+2561-SKU,Female,65,64.97,Month-to-month,0
+2562-SKU,Female,15,96.29,Month-to-month,1
+2563-SKU,Female,4,92.63,Two year,1
+2564-SKU,Male,60,78.46,Month-to-month,0
+2565-SKU,Female,61,86.64,Two year,0
+2566-SKU,Female,20,19.84,Month-to-month,1
+2567-SKU,Female,10,49.18,Month-to-month,0
+2568-SKU,Female,34,81.78,Two year,0
+2569-SKU,Female,48,18.93,One year,0
+2570-SKU,Male,33,21.3,Two year,0
+2571-SKU,Female,61,103.19,Month-to-month,0
+2572-SKU,Male,10,86.4,One year,1
+2573-SKU,Male,54,44.54,One year,0
+2574-SKU,Male,65,86.8,One year,0
+2575-SKU,Male,1,97.25,One year,1
+2576-SKU,Female,5,48.68,One year,0
+2577-SKU,Male,15,21.6,Month-to-month,1
+2578-SKU,Male,28,111.28,Month-to-month,1
+2579-SKU,Female,23,52.52,Two year,0
+2580-SKU,Female,17,28.65,Month-to-month,1
+2581-SKU,Female,13,67.19,One year,1
+2582-SKU,Male,14,94.85,Month-to-month,1
+2583-SKU,Female,11,40.16,One year,1
+2584-SKU,Female,28,44.95,One year,0
+2585-SKU,Male,42,42.27,Month-to-month,0
+2586-SKU,Female,61,117.17,Month-to-month,1
+2587-SKU,Female,64,37.74,Month-to-month,0
+2588-SKU,Female,31,75.55,One year,0
+2589-SKU,Female,10,110.53,Two year,1
+2590-SKU,Male,8,32.69,Month-to-month,1
+2591-SKU,Female,21,115.09,One year,1
+2592-SKU,Female,59,112.75,Month-to-month,1
+2593-SKU,Male,50,106.46,Month-to-month,0
+2594-SKU,Female,69,39.46,Two year,0
+2595-SKU,Male,70,81.41,Month-to-month,0
+2596-SKU,Female,30,94.09,Month-to-month,0
+2597-SKU,Male,17,116.6,Month-to-month,1
+2598-SKU,Male,20,36.04,Month-to-month,1
+2599-SKU,Male,48,94.6,Month-to-month,0
+2600-SKU,Male,2,51.88,Month-to-month,1
+2601-SKU,Female,37,35.56,One year,0
+2602-SKU,Male,1,60.14,Month-to-month,1
+2603-SKU,Female,4,97.38,Month-to-month,1
+2604-SKU,Male,54,64.48,Month-to-month,0
+2605-SKU,Male,25,71.75,Month-to-month,1
+2606-SKU,Male,3,117.52,One year,1
+2607-SKU,Female,9,57.91,Two year,0
+2608-SKU,Male,34,79.54,Month-to-month,1
+2609-SKU,Female,43,54.52,Two year,0
+2610-SKU,Female,22,57.28,One year,1
+2611-SKU,Female,70,87.56,One year,0
+2612-SKU,Female,2,111.79,Month-to-month,1
+2613-SKU,Female,66,72.24,Month-to-month,0
+2614-SKU,Female,32,94.84,Month-to-month,1
+2615-SKU,Female,16,26.92,One year,0
+2616-SKU,Female,1,39.12,Month-to-month,0
+2617-SKU,Female,72,68.21,Two year,0
+2618-SKU,Male,48,20.0,Month-to-month,0
+2619-SKU,Male,50,43.29,Month-to-month,0
+2620-SKU,Male,13,69.74,One year,1
+2621-SKU,Male,15,19.5,Month-to-month,0
+2622-SKU,Male,53,44.45,Month-to-month,1
+2623-SKU,Female,44,69.4,One year,0
+2624-SKU,Female,8,75.31,Two year,1
+2625-SKU,Female,46,110.58,Two year,0
+2626-SKU,Female,69,82.53,One year,0
+2627-SKU,Female,19,59.47,One year,1
+2628-SKU,Female,38,111.04,Two year,0
+2629-SKU,Female,11,96.49,Month-to-month,1
+2630-SKU,Male,43,38.0,Month-to-month,0
+2631-SKU,Male,20,31.08,Month-to-month,0
+2632-SKU,Male,20,85.58,Month-to-month,1
+2633-SKU,Male,21,73.99,One year,1
+2634-SKU,Female,57,96.97,One year,0
+2635-SKU,Female,50,91.88,One year,0
+2636-SKU,Female,26,80.52,Month-to-month,1
+2637-SKU,Male,30,116.64,One year,1
+2638-SKU,Female,31,71.36,Month-to-month,1
+2639-SKU,Female,42,29.31,One year,0
+2640-SKU,Female,68,100.83,One year,0
+2641-SKU,Male,61,43.19,Month-to-month,0
+2642-SKU,Female,61,95.73,Month-to-month,0
+2643-SKU,Male,70,113.71,Month-to-month,0
+2644-SKU,Male,68,87.68,Two year,0
+2645-SKU,Male,17,77.6,Two year,1
+2646-SKU,Male,19,64.04,One year,1
+2647-SKU,Female,51,54.44,Month-to-month,0
+2648-SKU,Male,70,53.3,Month-to-month,0
+2649-SKU,Male,63,81.64,One year,0
+2650-SKU,Female,30,93.13,Two year,0
+2651-SKU,Female,25,85.85,Month-to-month,1
+2652-SKU,Male,71,37.84,Month-to-month,0
+2653-SKU,Female,26,67.4,One year,1
+2654-SKU,Male,56,97.16,Month-to-month,0
+2655-SKU,Male,22,65.57,Month-to-month,1
+2656-SKU,Male,19,71.66,Month-to-month,1
+2657-SKU,Male,31,95.11,Month-to-month,1
+2658-SKU,Female,26,84.13,Two year,0
+2659-SKU,Male,42,58.93,Two year,0
+2660-SKU,Female,41,107.54,One year,0
+2661-SKU,Female,23,34.26,Month-to-month,1
+2662-SKU,Female,47,117.55,Month-to-month,1
+2663-SKU,Female,13,29.89,Month-to-month,1
+2664-SKU,Male,66,19.49,Month-to-month,0
+2665-SKU,Female,66,107.0,One year,0
+2666-SKU,Male,16,42.5,Month-to-month,1
+2667-SKU,Female,28,90.97,Month-to-month,1
+2668-SKU,Female,35,99.1,Month-to-month,1
+2669-SKU,Male,41,103.9,Month-to-month,0
+2670-SKU,Male,31,117.16,Month-to-month,1
+2671-SKU,Male,32,47.4,Month-to-month,0
+2672-SKU,Female,54,89.02,Two year,0
+2673-SKU,Female,72,29.54,Month-to-month,0
+2674-SKU,Male,59,58.68,Month-to-month,0
+2675-SKU,Male,41,102.8,Two year,1
+2676-SKU,Male,66,54.77,Two year,0
+2677-SKU,Male,54,77.11,One year,0
+2678-SKU,Female,40,68.38,Two year,0
+2679-SKU,Male,28,82.6,Month-to-month,1
+2680-SKU,Male,37,115.29,Month-to-month,1
+2681-SKU,Male,65,23.57,Month-to-month,0
+2682-SKU,Male,55,75.4,One year,0
+2683-SKU,Female,4,104.3,One year,1
+2684-SKU,Male,10,66.14,Month-to-month,1
+2685-SKU,Female,47,25.85,Month-to-month,0
+2686-SKU,Male,14,74.05,One year,0
+2687-SKU,Male,38,51.21,Month-to-month,0
+2688-SKU,Female,12,33.49,One year,0
+2689-SKU,Male,45,102.9,One year,0
+2690-SKU,Female,17,70.16,One year,1
+2691-SKU,Female,35,111.33,Two year,0
+2692-SKU,Male,66,98.6,Two year,0
+2693-SKU,Female,41,87.3,Month-to-month,1
+2694-SKU,Female,67,18.5,One year,0
+2695-SKU,Female,29,60.78,One year,0
+2696-SKU,Female,18,37.75,Month-to-month,1
+2697-SKU,Female,20,109.08,Month-to-month,1
+2698-SKU,Female,14,35.46,Month-to-month,1
+2699-SKU,Female,34,46.61,Month-to-month,1
+2700-SKU,Female,49,69.68,One year,0
+2701-SKU,Male,54,44.34,Two year,0
+2702-SKU,Male,31,38.99,Month-to-month,0
+2703-SKU,Female,58,77.91,Month-to-month,1
+2704-SKU,Male,42,26.89,Two year,0
+2705-SKU,Female,58,23.82,Month-to-month,0
+2706-SKU,Female,30,55.22,Month-to-month,0
+2707-SKU,Male,25,90.07,One year,1
+2708-SKU,Female,63,73.48,Month-to-month,0
+2709-SKU,Female,19,60.29,Month-to-month,1
+2710-SKU,Female,72,74.58,Month-to-month,0
+2711-SKU,Female,8,54.55,Month-to-month,1
+2712-SKU,Male,3,111.61,One year,1
+2713-SKU,Female,67,23.49,Month-to-month,0
+2714-SKU,Female,17,85.34,Month-to-month,1
+2715-SKU,Female,14,107.13,One year,1
+2716-SKU,Male,9,98.39,Two year,1
+2717-SKU,Female,62,36.4,Month-to-month,1
+2718-SKU,Male,21,47.59,Month-to-month,0
+2719-SKU,Male,37,89.7,One year,0
+2720-SKU,Female,11,26.43,Month-to-month,1
+2721-SKU,Female,20,99.19,Month-to-month,1
+2722-SKU,Male,35,89.89,One year,1
+2723-SKU,Female,53,90.96,Two year,0
+2724-SKU,Male,47,28.02,Two year,0
+2725-SKU,Male,52,89.78,One year,0
+2726-SKU,Female,8,85.98,One year,0
+2727-SKU,Female,4,101.09,Month-to-month,1
+2728-SKU,Male,27,22.16,One year,0
+2729-SKU,Male,44,20.31,Month-to-month,1
+2730-SKU,Male,40,55.3,Month-to-month,0
+2731-SKU,Male,47,32.88,One year,0
+2732-SKU,Female,44,73.84,One year,0
+2733-SKU,Female,48,109.73,Month-to-month,0
+2734-SKU,Female,52,57.15,Two year,0
+2735-SKU,Female,68,102.5,Month-to-month,0
+2736-SKU,Female,11,18.02,Month-to-month,0
+2737-SKU,Male,4,34.85,Month-to-month,1
+2738-SKU,Female,48,21.04,Two year,0
+2739-SKU,Female,26,50.81,One year,0
+2740-SKU,Female,39,108.82,Month-to-month,0
+2741-SKU,Female,58,27.7,One year,1
+2742-SKU,Female,19,78.64,Month-to-month,1
+2743-SKU,Male,58,63.15,Two year,0
+2744-SKU,Male,28,111.85,Month-to-month,1
+2745-SKU,Male,66,30.25,Month-to-month,0
+2746-SKU,Female,10,39.2,Two year,0
+2747-SKU,Male,58,20.95,Month-to-month,0
+2748-SKU,Male,14,61.39,Month-to-month,1
+2749-SKU,Female,15,45.78,One year,1
+2750-SKU,Female,33,104.99,Two year,0
+2751-SKU,Female,17,78.49,Month-to-month,1
+2752-SKU,Male,24,79.41,Month-to-month,0
+2753-SKU,Male,30,71.19,Month-to-month,1
+2754-SKU,Female,62,27.19,Month-to-month,0
+2755-SKU,Female,13,62.5,Month-to-month,1
+2756-SKU,Male,62,117.95,One year,0
+2757-SKU,Male,47,101.52,Two year,0
+2758-SKU,Female,16,107.35,Month-to-month,1
+2759-SKU,Female,66,100.32,Month-to-month,0
+2760-SKU,Male,43,28.3,Month-to-month,0
+2761-SKU,Female,8,40.74,Month-to-month,1
+2762-SKU,Male,3,18.31,Two year,0
+2763-SKU,Male,12,48.35,Month-to-month,1
+2764-SKU,Male,16,28.86,Month-to-month,0
+2765-SKU,Male,59,65.28,One year,0
+2766-SKU,Female,49,85.71,Month-to-month,0
+2767-SKU,Female,63,105.45,One year,0
+2768-SKU,Male,62,92.92,Month-to-month,0
+2769-SKU,Male,49,111.86,Two year,0
+2770-SKU,Male,51,23.39,Two year,0
+2771-SKU,Male,33,19.22,One year,0
+2772-SKU,Male,30,84.13,Two year,0
+2773-SKU,Female,59,46.94,Month-to-month,0
+2774-SKU,Female,15,43.35,Month-to-month,1
+2775-SKU,Female,23,51.09,One year,0
+2776-SKU,Female,45,44.98,One year,0
+2777-SKU,Male,62,69.14,Month-to-month,1
+2778-SKU,Male,71,62.01,Month-to-month,0
+2779-SKU,Male,15,69.24,Month-to-month,1
+2780-SKU,Male,46,85.27,Month-to-month,0
+2781-SKU,Male,64,56.71,Month-to-month,0
+2782-SKU,Female,46,43.13,One year,0
+2783-SKU,Male,56,34.62,Month-to-month,0
+2784-SKU,Female,44,52.95,Month-to-month,0
+2785-SKU,Female,29,92.18,One year,1
+2786-SKU,Female,62,93.67,One year,0
+2787-SKU,Female,52,84.69,Two year,0
+2788-SKU,Male,54,41.4,One year,1
+2789-SKU,Female,57,76.81,Month-to-month,0
+2790-SKU,Female,66,75.07,Two year,0
+2791-SKU,Female,22,66.43,Month-to-month,0
+2792-SKU,Male,20,73.0,Month-to-month,1
+2793-SKU,Male,33,67.18,One year,0
+2794-SKU,Male,72,74.55,Two year,0
+2795-SKU,Female,25,89.55,Month-to-month,1
+2796-SKU,Female,46,28.96,Month-to-month,0
+2797-SKU,Male,57,92.96,Month-to-month,0
+2798-SKU,Female,5,31.59,Month-to-month,1
+2799-SKU,Male,55,24.66,Month-to-month,0
+2800-SKU,Male,61,115.61,One year,1
+2801-SKU,Female,8,113.7,Month-to-month,1
+2802-SKU,Female,16,24.04,Two year,0
+2803-SKU,Female,48,62.33,Two year,0
+2804-SKU,Female,61,36.62,One year,0
+2805-SKU,Male,15,66.53,Two year,0
+2806-SKU,Male,65,101.02,Month-to-month,0
+2807-SKU,Male,22,113.06,Month-to-month,1
+2808-SKU,Male,3,81.43,One year,1
+2809-SKU,Male,54,53.39,Two year,0
+2810-SKU,Female,14,78.33,Two year,0
+2811-SKU,Male,36,49.2,Month-to-month,0
+2812-SKU,Male,67,108.98,Two year,0
+2813-SKU,Male,10,105.04,Month-to-month,1
+2814-SKU,Female,49,73.82,Two year,0
+2815-SKU,Female,65,50.48,Two year,0
+2816-SKU,Female,57,47.34,Month-to-month,0
+2817-SKU,Female,27,21.34,One year,0
+2818-SKU,Male,5,99.58,Month-to-month,1
+2819-SKU,Male,71,63.04,Month-to-month,0
+2820-SKU,Female,57,50.51,Month-to-month,0
+2821-SKU,Female,15,65.11,One year,0
+2822-SKU,Male,30,99.87,Two year,0
+2823-SKU,Male,20,30.46,One year,0
+2824-SKU,Female,37,103.77,Month-to-month,0
+2825-SKU,Female,3,107.75,Two year,1
+2826-SKU,Female,41,112.67,Two year,0
+2827-SKU,Female,39,57.75,Month-to-month,0
+2828-SKU,Male,26,39.71,Two year,0
+2829-SKU,Male,2,55.36,Month-to-month,0
+2830-SKU,Male,23,51.29,Two year,0
+2831-SKU,Female,23,35.62,Month-to-month,0
+2832-SKU,Female,16,78.73,Month-to-month,1
+2833-SKU,Male,9,65.66,Month-to-month,1
+2834-SKU,Male,13,104.57,One year,1
+2835-SKU,Male,28,21.21,Month-to-month,1
+2836-SKU,Male,27,82.39,Month-to-month,0
+2837-SKU,Female,51,94.29,One year,0
+2838-SKU,Male,64,93.95,Two year,0
+2839-SKU,Male,52,106.61,Month-to-month,0
+2840-SKU,Male,38,90.9,Month-to-month,1
+2841-SKU,Male,65,110.78,Month-to-month,1
+2842-SKU,Male,18,51.27,Month-to-month,1
+2843-SKU,Male,63,68.32,Two year,0
+2844-SKU,Male,51,19.41,Two year,0
+2845-SKU,Female,9,18.7,One year,1
+2846-SKU,Female,13,42.01,Month-to-month,1
+2847-SKU,Female,40,28.08,Two year,0
+2848-SKU,Female,55,44.02,One year,0
+2849-SKU,Male,43,35.7,Two year,0
+2850-SKU,Female,44,20.85,One year,0
+2851-SKU,Female,68,108.93,Two year,0
+2852-SKU,Male,33,18.82,One year,0
+2853-SKU,Male,24,91.61,Month-to-month,1
+2854-SKU,Female,36,33.21,Two year,0
+2855-SKU,Female,10,109.22,Month-to-month,1
+2856-SKU,Male,20,107.28,One year,1
+2857-SKU,Female,12,83.39,Month-to-month,1
+2858-SKU,Male,62,85.22,One year,0
+2859-SKU,Male,18,18.53,One year,0
+2860-SKU,Male,63,116.49,Month-to-month,0
+2861-SKU,Male,25,105.78,Month-to-month,1
+2862-SKU,Female,12,107.51,One year,1
+2863-SKU,Male,21,83.92,Two year,0
+2864-SKU,Male,25,52.48,Month-to-month,0
+2865-SKU,Female,11,107.36,Month-to-month,1
+2866-SKU,Male,64,47.15,One year,0
+2867-SKU,Female,50,74.27,Month-to-month,0
+2868-SKU,Female,62,27.97,Month-to-month,0
+2869-SKU,Female,49,110.2,Month-to-month,1
+2870-SKU,Male,14,32.08,Month-to-month,1
+2871-SKU,Female,1,40.49,Month-to-month,0
+2872-SKU,Female,25,73.81,Month-to-month,0
+2873-SKU,Male,59,94.41,Month-to-month,0
+2874-SKU,Female,72,79.94,Month-to-month,0
+2875-SKU,Female,69,41.21,Month-to-month,0
+2876-SKU,Female,5,18.09,Month-to-month,1
+2877-SKU,Female,19,93.72,Month-to-month,0
+2878-SKU,Female,23,116.52,Two year,0
+2879-SKU,Male,9,98.99,Month-to-month,1
+2880-SKU,Female,50,64.02,Month-to-month,0
+2881-SKU,Female,16,108.38,Month-to-month,0
+2882-SKU,Male,33,58.98,Month-to-month,0
+2883-SKU,Male,2,70.49,One year,1
+2884-SKU,Male,14,65.71,One year,0
+2885-SKU,Female,1,62.76,Two year,0
+2886-SKU,Male,58,95.52,One year,0
+2887-SKU,Female,16,70.68,Two year,1
+2888-SKU,Female,47,49.67,Month-to-month,0
+2889-SKU,Male,44,43.82,Month-to-month,1
+2890-SKU,Male,14,21.77,Month-to-month,1
+2891-SKU,Female,24,76.32,Month-to-month,1
+2892-SKU,Male,55,41.0,Month-to-month,1
+2893-SKU,Female,15,32.81,One year,0
+2894-SKU,Male,72,83.38,Month-to-month,0
+2895-SKU,Male,34,86.12,Two year,0
+2896-SKU,Male,2,93.22,Two year,1
+2897-SKU,Female,27,68.36,Month-to-month,0
+2898-SKU,Male,72,107.41,Month-to-month,0
+2899-SKU,Female,23,111.63,Month-to-month,1
+2900-SKU,Female,68,98.74,Month-to-month,1
+2901-SKU,Female,14,81.56,Month-to-month,1
+2902-SKU,Female,63,48.37,Month-to-month,0
+2903-SKU,Male,65,116.29,Month-to-month,1
+2904-SKU,Female,68,45.41,Month-to-month,0
+2905-SKU,Female,63,38.27,Two year,0
+2906-SKU,Male,64,62.22,One year,0
+2907-SKU,Female,32,23.68,Two year,0
+2908-SKU,Male,13,115.85,Month-to-month,1
+2909-SKU,Female,66,76.84,Month-to-month,0
+2910-SKU,Male,19,73.7,One year,0
+2911-SKU,Female,24,83.58,Month-to-month,1
+2912-SKU,Male,11,67.7,Month-to-month,1
+2913-SKU,Female,59,21.21,One year,0
+2914-SKU,Female,15,79.23,One year,1
+2915-SKU,Male,10,89.62,Month-to-month,1
+2916-SKU,Male,41,59.67,Month-to-month,1
+2917-SKU,Male,27,93.73,Month-to-month,1
+2918-SKU,Male,60,40.7,Month-to-month,0
+2919-SKU,Female,52,40.13,Month-to-month,0
+2920-SKU,Female,28,34.14,Month-to-month,0
+2921-SKU,Male,65,55.2,Month-to-month,0
+2922-SKU,Female,17,102.7,Two year,0
+2923-SKU,Male,44,100.79,One year,1
+2924-SKU,Male,10,56.28,One year,0
+2925-SKU,Female,63,76.91,Month-to-month,0
+2926-SKU,Female,47,90.08,Month-to-month,1
+2927-SKU,Female,38,42.12,Month-to-month,0
+2928-SKU,Female,70,34.81,Month-to-month,0
+2929-SKU,Female,53,115.21,Month-to-month,1
+2930-SKU,Female,44,79.76,Two year,0
+2931-SKU,Female,54,116.14,One year,0
+2932-SKU,Male,20,51.78,Month-to-month,0
+2933-SKU,Male,31,88.3,Month-to-month,1
+2934-SKU,Male,7,40.26,Two year,0
+2935-SKU,Male,58,44.12,Month-to-month,0
+2936-SKU,Male,10,69.19,Month-to-month,1
+2937-SKU,Female,10,49.96,Month-to-month,0
+2938-SKU,Male,39,34.76,Two year,0
+2939-SKU,Male,28,44.29,Two year,0
+2940-SKU,Male,30,21.57,Month-to-month,0
+2941-SKU,Male,37,88.44,Two year,0
+2942-SKU,Male,67,67.21,Two year,0
+2943-SKU,Male,43,27.42,Month-to-month,0
+2944-SKU,Male,52,35.17,Month-to-month,0
+2945-SKU,Female,56,28.25,Month-to-month,0
+2946-SKU,Female,68,79.26,Two year,0
+2947-SKU,Male,9,27.42,Month-to-month,0
+2948-SKU,Female,23,93.43,Two year,0
+2949-SKU,Female,63,20.05,Month-to-month,0
+2950-SKU,Female,61,42.94,One year,0
+2951-SKU,Female,40,107.07,Month-to-month,1
+2952-SKU,Male,44,89.85,One year,0
+2953-SKU,Female,24,25.3,Two year,0
+2954-SKU,Female,51,100.11,Two year,0
+2955-SKU,Female,58,67.3,Two year,0
+2956-SKU,Male,33,102.68,Month-to-month,1
+2957-SKU,Male,16,78.07,One year,0
+2958-SKU,Male,22,86.18,Month-to-month,1
+2959-SKU,Male,57,117.35,Month-to-month,0
+2960-SKU,Male,62,41.23,Month-to-month,0
+2961-SKU,Male,71,80.39,Month-to-month,0
+2962-SKU,Male,72,64.03,Month-to-month,0
+2963-SKU,Female,70,21.95,Two year,0
+2964-SKU,Female,30,19.45,Month-to-month,1
+2965-SKU,Female,23,29.92,One year,1
+2966-SKU,Male,32,82.91,Month-to-month,1
+2967-SKU,Male,57,74.72,Month-to-month,1
+2968-SKU,Male,9,73.34,Month-to-month,1
+2969-SKU,Male,31,21.19,Two year,0
+2970-SKU,Male,71,64.93,Two year,0
+2971-SKU,Female,9,110.46,Two year,1
+2972-SKU,Female,13,57.76,Two year,0
+2973-SKU,Male,58,80.49,Month-to-month,0
+2974-SKU,Male,3,95.98,Month-to-month,1
+2975-SKU,Male,35,96.39,One year,1
+2976-SKU,Male,21,69.93,Month-to-month,1
+2977-SKU,Female,64,103.8,Month-to-month,1
+2978-SKU,Male,52,57.14,Month-to-month,0
+2979-SKU,Male,34,106.87,One year,0
+2980-SKU,Male,35,42.02,One year,0
+2981-SKU,Male,15,46.02,Month-to-month,1
+2982-SKU,Female,6,23.31,Month-to-month,1
+2983-SKU,Male,32,97.56,One year,0
+2984-SKU,Male,52,59.71,One year,0
+2985-SKU,Female,28,40.91,Month-to-month,1
+2986-SKU,Female,64,41.18,One year,0
+2987-SKU,Female,19,108.14,Month-to-month,1
+2988-SKU,Male,15,101.39,Month-to-month,1
+2989-SKU,Male,6,73.35,Two year,0
+2990-SKU,Female,38,79.61,One year,0
+2991-SKU,Female,26,65.43,Month-to-month,1
+2992-SKU,Female,51,57.17,One year,0
+2993-SKU,Female,53,109.55,One year,0
+2994-SKU,Female,56,30.56,Two year,0
+2995-SKU,Female,59,59.84,One year,0
+2996-SKU,Male,70,52.46,One year,0
+2997-SKU,Male,58,67.82,Month-to-month,0
+2998-SKU,Male,13,63.76,Month-to-month,1
+2999-SKU,Female,43,69.89,Month-to-month,0
+3000-SKU,Female,51,31.99,Month-to-month,0
