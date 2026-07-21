@@ -2,7 +2,7 @@ import streamlit as st
 import pandas as pd
 import joblib
 
-# 1. Load the "Brains" (Model and Scaler)
+# 1. Load the "Brains"   (Model and Scaler):
 @st.cache_resource
 def load_assets():
     model = joblib.load('churn_rf_model.joblib')
